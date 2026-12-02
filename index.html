@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="Каталог «Корзинки», корзина и оформление учебного заказа.">
+  <meta name="description" content="Магазин продуктов с доставкой и самовывозом.">
   <meta name="theme-color" content="#f8f6ef">
   <meta name="page-type" content="place">
   <meta name="site-kind" content="other">
   <meta name="page-kind" content="place">
-  <title>Корзинка — магазин продуктов</title>
-  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <title>Магазин</title>
+  <link rel="icon" href="assets/mark.svg?v=6" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=6">
   <script defer src="catalog.js?v=2"></script>
   <script defer src="app.js?v=5"></script>
 </head>
@@ -44,18 +44,10 @@
   </svg>
 
   <header class="topbar shell" data-enter>
-    <div class="brand-panel">
-      <h1>Корзинка</h1>
-      <p>Продукты на каждый день</p>
-      <div class="brand-art" aria-hidden="true">
-        <span class="art-orbit"></span>
-        <span class="art-leaf"></span>
-        <span class="art-basket"><svg class="icon"><use href="#i-basket"></use></svg></span>
-      </div>
-      <button id="about-button" class="icon-button" type="button" aria-label="О магазине">
-        <svg class="icon"><use href="#i-info"></use></svg>
-      </button>
-    </div>
+    <h1>Магазин</h1>
+    <button id="about-button" class="icon-button" type="button" aria-label="О магазине">
+      <svg class="icon"><use href="#i-info"></use></svg>
+    </button>
   </header>
 
   <main class="shell main">
@@ -91,7 +83,7 @@
       <h2>Отзывы</h2>
       <form id="review-form" class="panel review-form">
         <fieldset>
-          <legend>Как вам «Корзинка»?</legend>
+          <legend>Как вам магазин?</legend>
           <div class="stars" id="rating"></div>
         </fieldset>
         <label for="review-text">Ваш отзыв</label>
@@ -126,7 +118,7 @@
       <h1 id="about-title">О магазине</h1>
       <form method="dialog"><button class="icon-button" value="close" aria-label="Закрыть" autofocus><svg class="icon"><use href="#i-close"></use></svg></button></form>
     </div>
-    <p>«Корзинка» — продуктовый магазин с доставкой и самовывозом.</p>
+    <p>Продукты с доставкой и самовывозом.</p>
     <p class="muted">Учебный прототип. Заказы, оплата и отзывы сохраняются только в этом приложении.</p>
   </dialog>
   <div id="announcement" class="sr-only" aria-live="polite"></div>

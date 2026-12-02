@@ -42,18 +42,8 @@ h1, h2 { font-weight: 650; line-height: 1.15; letter-spacing: -.035em; }
 .icon { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
 .sr-only { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; white-space: nowrap; }
 .shell { width: min(100% - 32px, 576px); margin-inline: auto; }
-.topbar { padding-top: calc(12px + var(--top-inset)); }
-.brand-panel { position: relative; isolation: isolate; overflow: hidden; min-height: 112px; display: flex; flex-direction: column; justify-content: center; padding: 16px 20px; border-radius: 20px; background: #dce8d4; color: var(--green); }
-.brand-panel h1 { font-family: Georgia, 'Times New Roman', serif; font-weight: 500; font-size: clamp(36px, 10vw, 48px); line-height: 1; letter-spacing: -.06em; }
-.brand-panel p { margin-top: 8px; font-size: 14px; }
-.brand-panel .icon-button { position: absolute; top: 8px; right: 8px; background: transparent; border-color: transparent; }
-.brand-panel .icon-button:hover { background: #ffffff60; }
-.brand-art { position: absolute; z-index: -1; width: 112px; height: 112px; bottom: -16px; right: 32px; pointer-events: none; }
-.art-orbit, .art-leaf, .art-basket { position: absolute; display: grid; place-items: center; }
-.art-orbit { inset: 5px 5px 4px; background: #c9dbbe; border-radius: 50%; }
-.art-basket { inset: 22px 18px 22px; color: var(--green); transform: rotate(-12deg); }
-.art-basket .icon { width: 64px; height: 64px; stroke-width: 1; }
-.art-leaf { width: 24px; height: 14px; right: 9px; top: 13px; border-radius: 80% 6px 80% 6px; background: #aac39e; transform: rotate(-29deg); }
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-top: calc(12px + var(--top-inset)); }
+.topbar h1 { color: var(--green); font-size: 30px; text-wrap: balance; }
 .icon-button { display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; background: var(--paper); }
 .icon-button:hover { background: var(--soft); }
 .main { padding-bottom: calc(92px + var(--bottom-inset)); }
@@ -185,8 +175,6 @@ textarea { resize: vertical; }
   .product-tail { display: grid; justify-items: end; gap: 0; }
 }
 @media (max-width: 340px) {
-  .brand-panel { padding-inline: 14px; }
-  .brand-art { right: 19px; }
   .product { grid-template-columns: 36px minmax(0, 1fr) auto; gap: 6px; }
   .product-marker { width: 36px; height: 36px; }
   .product-marker .icon { width: 20px; height: 20px; }
@@ -204,11 +192,9 @@ textarea { resize: vertical; }
   .sheet[open] { animation: sheet-in .32s var(--ease) both; }
   .sheet[open]::backdrop { animation: fade .24s var(--ease) both; }
   [data-enter], .view-enter { animation: reveal .32s var(--ease) both; }
-  .art-basket { animation: basket-in .44s var(--ease) both; }
   @keyframes roll { from { transform: translateY(var(--start, 68%)); opacity: .3; } }
   @keyframes reveal { from { transform: translateY(8px); opacity: 0; } }
   @keyframes pop { from { transform: scale(.73); opacity: .42; } 70% { transform: scale(1.09); } }
   @keyframes sheet-in { from { transform: translateY(100%); } }
   @keyframes fade { from { opacity: 0; } }
-  @keyframes basket-in { from { transform: translateY(9px) rotate(-23deg); opacity: .45; } }
 }
