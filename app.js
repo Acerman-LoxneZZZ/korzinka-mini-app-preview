@@ -1,8 +1,16 @@
 "use strict";
 
-const {categories, products, rates, shelf} = window.KORZINKA_CATALOG;
+const {categories, products, rates, featured} = window.KORZINKA_CATALOG;
 const byId = new Map(products.map(product => [product.id, product]));
-const byPhoto = new Map(products.filter(product => product.photo).map(product => [product.photo, product]));
+const byCategory = new Map(categories.map(item => [item.id, item]));
+const categoryIcons = ["🥛", "🥩", "🐟", "🥖", "🌿", "🌾", "🍫", "🧃", "🍲", "🍿", "🧼"];
+const produceIcons = [
+  ["томат", "🍅"], ["яблок", "🍏"], ["морков", "🥕"], ["банан", "🍌"],
+  ["клубник", "🍓"], ["огур", "🥒"], ["картофел", "🥔"], ["лимон", "🍋"],
+];
+const featuredIds = new Set(featured);
+const defaultProducts = [...featured.map(id => byId.get(id)).filter(Boolean),
+  ...products.filter(product => !featuredIds.has(product.id))];
 const currency = new Intl.NumberFormat("ru-RU", {style: "currency", currency: "RUB", maximumFractionDigits: 0});
 const date = new Intl.DateTimeFormat("ru-RU", {dateStyle: "long", timeStyle: "short"});
 const money = amount => currency.format(amount);
@@ -33,8 +41,7 @@ let limit = null;
 let sheetView = "cart";
 let telegram;
 let paying = false;
-const pageSize = 24;
-const shelfSize = shelf.length;
+const pageSize = 18;
 const cartDialog = $("#cart-dialog");
 
 function save() {
@@ -75,17 +82,17 @@ function stepper(product, motion = "") {
     '<span class="count"><span class="' + (motion ? "changed " + motion : "") + '">' + count + '</span></span>' + add;
 }
 
-function productCard(product) {
-  const photo = product.photo
-    ? '<img class="product-photo" width="384" height="294" src="assets/' + product.photo +
-      '.webp" alt="" ' + (shelf.indexOf(product.photo) > 3 ? 'loading="lazy"' : '') + '>'
-    : "";
+function productRow(product) {
+  const produceMarker = product.category === "c4" &&
+    produceIcons.find(([prefix]) => normalize(product.name).startsWith(prefix));
+  const marker = produceMarker?.[1] || categoryIcons[Number(product.category.slice(1))] || "🛒";
   const meta = product.size || product.group;
-  return '<article class="product ' + (photo ? "" : "compact") + '">' + photo +
+  return '<article class="product" data-category-tone="' + escape(product.category) +
+    '"><span class="product-marker" aria-hidden="true">' + marker + '</span>' +
     '<div class="product-body"><h3 class="product-heading">' + escape(product.name) + '</h3>' +
-    '<p class="product-meta">' + escape(meta) + '</p><div class="product-tail"><span class="price">' +
+    '<p class="product-meta">' + escape(meta) + '</p></div><div class="product-tail"><span class="price">' +
     money(product.price) + '</span><div class="stepper ' + (cart.has(product.id) ? "" : "empty") +
-    '" data-product="' + escape(product.id) + '">' + stepper(product) + '</div></div></div></article>';
+    '" data-product="' + escape(product.id) + '">' + stepper(product) + '</div></div></article>';
 }
 
 function normalize(input) {
@@ -94,28 +101,22 @@ function normalize(input) {
 
 function renderCatalog() {
   const query = normalize($("#search").value);
-  const isShelf = !query && category === "all";
-  const shelfProducts = shelf.map(photo => byPhoto.get(photo)).filter(Boolean);
-  const display = isShelf
-    ? [...shelfProducts, ...products.filter(product => !product.photo)]
-    : products.filter(product => {
-      if (category !== "all" && product.category !== category) return false;
-      if (group && product.group !== group) return false;
-      const categoryName = categories.find(item => item.id === product.category).name;
-      const text = normalize([product.name, product.size, product.group, categoryName].join(" "));
-      return query.split(/\s+/).every(word => text.includes(word));
-    });
-  const visibleCount = limit ?? (isShelf ? shelfSize : pageSize);
-  const title = query ? "Результаты поиска" : category === "all" ? (isShelf && limit === null ? "На каждый день" : "Все товары") :
-    categories.find(item => item.id === category).short;
+  const allProducts = !query && category === "all";
+  const display = allProducts ? defaultProducts : products.filter(product => {
+    if (category !== "all" && product.category !== category) return false;
+    if (group && product.group !== group) return false;
+    const categoryName = byCategory.get(product.category).name;
+    const text = normalize([product.name, product.size, product.group, categoryName].join(" "));
+    return query.split(/\s+/).every(word => text.includes(word));
+  });
+  const visibleCount = limit ?? pageSize;
+  const title = query ? "Результаты поиска" : category === "all" ? "Каталог" : byCategory.get(category).short;
   $("#catalog-title").textContent = title;
-  $("#result-count").textContent = isShelf ? "" : display.length + " в каталоге";
+  $("#result-count").textContent = allProducts ? "" : "Найдено: " + display.length;
   $("#catalog").innerHTML = display.length
-    ? display.slice(0, visibleCount).map(productCard).join("")
-    : '<p class="message wide">Товары не найдены. Попробуйте другой запрос или категорию.</p>';
-  const more = $("#load-more");
-  more.hidden = visibleCount >= display.length;
-  more.firstChild.textContent = isShelf && limit === null ? "Открыть весь каталог " : "Показать ещё ";
+    ? display.slice(0, visibleCount).map(productRow).join("")
+    : '<p class="message">Товары не найдены. Попробуйте другой запрос или категорию.</p>';
+  $("#load-more").hidden = visibleCount >= display.length;
 }
 
 function setCategory(id) {
@@ -130,6 +131,12 @@ function setCategory(id) {
   const groups = [...new Set(products.filter(product => product.category === id).map(product => product.group))];
   select.replaceChildren(new Option("Все подкатегории", ""), ...groups.map(name => new Option(name, name)));
   renderCatalog();
+  const catalog = $("#catalog");
+  if (matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+    catalog.getAnimations().forEach(animation => animation.cancel());
+    catalog.animate([{opacity: .68, transform: "translateY(4px)"}, {opacity: 1, transform: "none"}],
+      {duration: 210, easing: "ease-out"});
+  }
 }
 
 $("#categories").innerHTML = [{id: "all", short: "Все товары"}, ...categories].map(item =>
@@ -137,16 +144,20 @@ $("#categories").innerHTML = [{id: "all", short: "Все товары"}, ...cate
   (item.id === "all") + '">' + escape(item.short) + '</button>').join("");
 $("#search").addEventListener("input", () => { limit = null; renderCatalog(); });
 $("#subcategory").addEventListener("change", event => { group = event.target.value; limit = null; renderCatalog(); });
-$("#load-more").addEventListener("click", () => { limit = (limit ?? 0) + pageSize; renderCatalog(); });
+$("#load-more").addEventListener("click", () => { limit = (limit ?? pageSize) + pageSize; renderCatalog(); });
 
 function renderTotals(animate = false) {
   const {count, amount} = totals();
-  $("#cart-total").textContent = money(amount);
+  const button = $("#open-cart");
+  const total = $("#cart-total");
   const badge = $("#cart-count");
+  total.hidden = count === 0;
+  $("#cart-label").hidden = count > 0;
+  total.textContent = money(amount);
   badge.hidden = count === 0;
-  badge.textContent = count;
+  badge.textContent = count > 99 ? "99+" : count;
+  button.setAttribute("aria-label", count ? "Корзина · " + money(amount) : "Корзина");
   if (animate) {
-    const button = $("#open-cart");
     button.classList.remove("bump");
     requestAnimationFrame(() => requestAnimationFrame(() => button.classList.add("bump")));
   }

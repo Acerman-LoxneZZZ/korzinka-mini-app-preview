@@ -64,8 +64,7 @@ window.KORZINKA_CATALOG = {
       "name": "Молоко «Простоквашино» 2,5%",
       "size": "930 мл",
       "price": 115,
-      "invoice": "Молоко «Простоквашино» 2,5%",
-      "photo": "milk"
+      "invoice": "Молоко «Простоквашино» 2,5%"
     },
     {
       "id": "milk2",
@@ -74,8 +73,7 @@ window.KORZINKA_CATALOG = {
       "name": "Молоко «Домик в деревне» 3,2%",
       "size": "950 мл",
       "price": 130,
-      "invoice": "Молоко «Домик в деревне» 3,2%",
-      "photo": ""
+      "invoice": "Молоко «Домик в деревне» 3,2%"
     },
     {
       "id": "milk3",
@@ -84,8 +82,7 @@ window.KORZINKA_CATALOG = {
       "name": "Молоко «Пискарёвское» 2,5%",
       "size": "900 мл",
       "price": 100,
-      "invoice": "Молоко «Пискарёвское» 2,5%",
-      "photo": ""
+      "invoice": "Молоко «Пискарёвское» 2,5%"
     },
     {
       "id": "milk4",
@@ -94,8 +91,7 @@ window.KORZINKA_CATALOG = {
       "name": "Молоко «Петмол» ультрапастеризованное 3,2%",
       "size": "950 мл",
       "price": 135,
-      "invoice": "Молоко «Петмол» 3,2%",
-      "photo": ""
+      "invoice": "Молоко «Петмол» 3,2%"
     },
     {
       "id": "milk5",
@@ -104,8 +100,7 @@ window.KORZINKA_CATALOG = {
       "name": "Молоко «Пармалат» ультрапастеризованное 3,5%",
       "size": "1 л",
       "price": 160,
-      "invoice": "Молоко «Пармалат» 3,5%",
-      "photo": ""
+      "invoice": "Молоко «Пармалат» 3,5%"
     },
     {
       "id": "kefir1",
@@ -114,8 +109,7 @@ window.KORZINKA_CATALOG = {
       "name": "Кефир «Простоквашино» 2,5%",
       "size": "930 г",
       "price": 125,
-      "invoice": "Кефир «Простоквашино» 2,5%",
-      "photo": ""
+      "invoice": "Кефир «Простоквашино» 2,5%"
     },
     {
       "id": "kefir2",
@@ -124,8 +118,7 @@ window.KORZINKA_CATALOG = {
       "name": "Кефир «Домик в деревне» 1%",
       "size": "900 г",
       "price": 115,
-      "invoice": "Кефир «Домик в деревне» 1%",
-      "photo": ""
+      "invoice": "Кефир «Домик в деревне» 1%"
     },
     {
       "id": "kefir3",
@@ -134,8 +127,7 @@ window.KORZINKA_CATALOG = {
       "name": "Кефир «Пискарёвский» 2,5%",
       "size": "900 г",
       "price": 105,
-      "invoice": "Кефир «Пискарёвский» 2,5%",
-      "photo": ""
+      "invoice": "Кефир «Пискарёвский» 2,5%"
     },
     {
       "id": "kefir4",
@@ -144,8 +136,7 @@ window.KORZINKA_CATALOG = {
       "name": "Кефир «Большая Кружка» 2,5%",
       "size": "900 г",
       "price": 110,
-      "invoice": "Кефир «Большая Кружка» 2,5%",
-      "photo": ""
+      "invoice": "Кефир «Большая Кружка» 2,5%"
     },
     {
       "id": "kefir5",
@@ -154,8 +145,7 @@ window.KORZINKA_CATALOG = {
       "name": "Кефир «Вкуснотеево» 3,2%",
       "size": "900 г",
       "price": 140,
-      "invoice": "Кефир «Вкуснотеево» 3,2%",
-      "photo": ""
+      "invoice": "Кефир «Вкуснотеево» 3,2%"
     },
     {
       "id": "yogurt1",
@@ -164,8 +154,7 @@ window.KORZINKA_CATALOG = {
       "name": "Йогурт «Чудо» клубничный",
       "size": "260 г",
       "price": 85,
-      "invoice": "Йогурт «Чудо» клубничный",
-      "photo": "yogurt"
+      "invoice": "Йогурт «Чудо» клубничный"
     },
     {
       "id": "yogurt2",
@@ -174,8 +163,7 @@ window.KORZINKA_CATALOG = {
       "name": "Йогурт «Слобода» с персиком",
       "size": "180 г",
       "price": 65,
-      "invoice": "Йогурт «Слобода» с персиком",
-      "photo": ""
+      "invoice": "Йогурт «Слобода» с персиком"
     },
     {
       "id": "yogurt3",
@@ -184,8 +172,7 @@ window.KORZINKA_CATALOG = {
       "name": "Йогурт «Вкуснотеево» с клубникой",
       "size": "150 г",
       "price": 60,
-      "invoice": "Йогурт «Вкуснотеево» с клубникой",
-      "photo": ""
+      "invoice": "Йогурт «Вкуснотеево» с клубникой"
     },
     {
       "id": "yogurt4",
@@ -194,8 +181,7 @@ window.KORZINKA_CATALOG = {
       "name": "Йогурт «Эпика» с манго и семенами чиа",
       "size": "130 г",
       "price": 90,
-      "invoice": "Йогурт «Эпика» манго-чиа",
-      "photo": ""
+      "invoice": "Йогурт «Эпика» манго-чиа"
     },
     {
       "id": "yogurt5",
@@ -204,8 +190,7 @@ window.KORZINKA_CATALOG = {
       "name": "Йогурт греческий «Савушкин» 2%",
       "size": "140 г",
       "price": 75,
-      "invoice": "Йогурт греческий «Савушкин» 2%",
-      "photo": ""
+      "invoice": "Йогурт греческий «Савушкин» 2%"
     },
     {
       "id": "tvorog1",
@@ -214,8 +199,7 @@ window.KORZINKA_CATALOG = {
       "name": "Творог «Простоквашино» 5%",
       "size": "200 г",
       "price": 140,
-      "invoice": "Творог «Простоквашино» 5%",
-      "photo": ""
+      "invoice": "Творог «Простоквашино» 5%"
     },
     {
       "id": "tvorog2",
@@ -224,8 +208,7 @@ window.KORZINKA_CATALOG = {
       "name": "Творог «Пискарёвский» 5%",
       "size": "250 г",
       "price": 145,
-      "invoice": "Творог «Пискарёвский» 5%",
-      "photo": ""
+      "invoice": "Творог «Пискарёвский» 5%"
     },
     {
       "id": "tvorog3",
@@ -234,8 +217,7 @@ window.KORZINKA_CATALOG = {
       "name": "Творог «Савушкин» 9%",
       "size": "200 г",
       "price": 135,
-      "invoice": "Творог «Савушкин» 9%",
-      "photo": ""
+      "invoice": "Творог «Савушкин» 9%"
     },
     {
       "id": "tvorog4",
@@ -244,8 +226,7 @@ window.KORZINKA_CATALOG = {
       "name": "Творог «Вкуснотеево» 9%",
       "size": "300 г",
       "price": 230,
-      "invoice": "Творог «Вкуснотеево» 9%",
-      "photo": ""
+      "invoice": "Творог «Вкуснотеево» 9%"
     },
     {
       "id": "tvorog5",
@@ -254,8 +235,7 @@ window.KORZINKA_CATALOG = {
       "name": "Творог «Домик в деревне» 5%",
       "size": "170 г",
       "price": 125,
-      "invoice": "Творог «Домик в деревне» 5%",
-      "photo": ""
+      "invoice": "Творог «Домик в деревне» 5%"
     },
     {
       "id": "cheese1",
@@ -264,8 +244,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сыр «Брест-Литовск» российский",
       "size": "200 г",
       "price": 230,
-      "invoice": "Сыр «Брест-Литовск» российский",
-      "photo": ""
+      "invoice": "Сыр «Брест-Литовск» российский"
     },
     {
       "id": "cheese2",
@@ -274,8 +253,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сыр «Ламбер» 50%",
       "size": "180 г",
       "price": 290,
-      "invoice": "Сыр «Ламбер» 50%",
-      "photo": ""
+      "invoice": "Сыр «Ламбер» 50%"
     },
     {
       "id": "cheese3",
@@ -284,8 +262,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сыр «Сваля» тильзитер",
       "size": "200 г",
       "price": 270,
-      "invoice": "Сыр «Сваля» тильзитер",
-      "photo": ""
+      "invoice": "Сыр «Сваля» тильзитер"
     },
     {
       "id": "cheese4",
@@ -294,8 +271,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сыр «Умалат» моцарелла",
       "size": "125 г",
       "price": 170,
-      "invoice": "Сыр «Умалат» моцарелла",
-      "photo": ""
+      "invoice": "Сыр «Умалат» моцарелла"
     },
     {
       "id": "cheese5",
@@ -304,8 +280,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сыр «Хохланд» творожный сливочный",
       "size": "140 г",
       "price": 180,
-      "invoice": "Сыр «Хохланд» творожный",
-      "photo": ""
+      "invoice": "Сыр «Хохланд» творожный"
     },
     {
       "id": "butter1",
@@ -314,8 +289,7 @@ window.KORZINKA_CATALOG = {
       "name": "Масло «Брест-Литовск» 82,5%",
       "size": "180 г",
       "price": 260,
-      "invoice": "Масло «Брест-Литовск» 82,5%",
-      "photo": ""
+      "invoice": "Масло «Брест-Литовск» 82,5%"
     },
     {
       "id": "butter2",
@@ -324,8 +298,7 @@ window.KORZINKA_CATALOG = {
       "name": "Масло «Простоквашино» 82,5%",
       "size": "180 г",
       "price": 280,
-      "invoice": "Масло «Простоквашино» 82,5%",
-      "photo": ""
+      "invoice": "Масло «Простоквашино» 82,5%"
     },
     {
       "id": "butter3",
@@ -334,8 +307,7 @@ window.KORZINKA_CATALOG = {
       "name": "Масло «Тысяча озёр» 82,5%",
       "size": "180 г",
       "price": 290,
-      "invoice": "Масло «Тысяча озёр» 82,5%",
-      "photo": ""
+      "invoice": "Масло «Тысяча озёр» 82,5%"
     },
     {
       "id": "butter4",
@@ -344,8 +316,7 @@ window.KORZINKA_CATALOG = {
       "name": "Масло «Экомилк» 82,5%",
       "size": "180 г",
       "price": 250,
-      "invoice": "Масло «Экомилк» 82,5%",
-      "photo": ""
+      "invoice": "Масло «Экомилк» 82,5%"
     },
     {
       "id": "butter5",
@@ -354,8 +325,7 @@ window.KORZINKA_CATALOG = {
       "name": "Масло «Вкуснотеево» 82,5%",
       "size": "180 г",
       "price": 280,
-      "invoice": "Масло «Вкуснотеево» 82,5%",
-      "photo": ""
+      "invoice": "Масло «Вкуснотеево» 82,5%"
     },
     {
       "id": "cream1",
@@ -364,8 +334,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сливки «Петмол» 10%",
       "size": "500 мл",
       "price": 210,
-      "invoice": "Сливки «Петмол» 10%",
-      "photo": ""
+      "invoice": "Сливки «Петмол» 10%"
     },
     {
       "id": "cream2",
@@ -374,8 +343,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сливки «Простоквашино» 10%",
       "size": "350 г",
       "price": 170,
-      "invoice": "Сливки «Простоквашино» 10%",
-      "photo": ""
+      "invoice": "Сливки «Простоквашино» 10%"
     },
     {
       "id": "cream3",
@@ -384,8 +352,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сливки «Домик в деревне» 20%",
       "size": "200 г",
       "price": 150,
-      "invoice": "Сливки «Домик в деревне» 20%",
-      "photo": ""
+      "invoice": "Сливки «Домик в деревне» 20%"
     },
     {
       "id": "cream4",
@@ -394,8 +361,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сливки «Пармалат» 23%",
       "size": "200 мл",
       "price": 180,
-      "invoice": "Сливки «Пармалат» 23%",
-      "photo": ""
+      "invoice": "Сливки «Пармалат» 23%"
     },
     {
       "id": "cream5",
@@ -404,8 +370,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сливки «Петмол» для взбивания 33%",
       "size": "500 мл",
       "price": 440,
-      "invoice": "Сливки «Петмол» 33%",
-      "photo": ""
+      "invoice": "Сливки «Петмол» 33%"
     },
     {
       "id": "curd1",
@@ -414,8 +379,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сырок творожный «Ростагроэкспорт» с ванилью",
       "size": "45 г",
       "price": 45,
-      "invoice": "Сырок «Ростагроэкспорт» ваниль",
-      "photo": ""
+      "invoice": "Сырок «Ростагроэкспорт» ваниль"
     },
     {
       "id": "curd2",
@@ -424,8 +388,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сырок глазированный «Свитлогорье» с какао",
       "size": "50 г",
       "price": 65,
-      "invoice": "Сырок «Свитлогорье» какао",
-      "photo": ""
+      "invoice": "Сырок «Свитлогорье» какао"
     },
     {
       "id": "curd3",
@@ -434,8 +397,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сырок глазированный «Чудо» кокос",
       "size": "40 г",
       "price": 55,
-      "invoice": "Сырок «Чудо» кокос",
-      "photo": ""
+      "invoice": "Сырок «Чудо» кокос"
     },
     {
       "id": "curd4",
@@ -444,8 +406,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сырок творожный «Простоквашино» со сгущёнкой",
       "size": "40 г",
       "price": 50,
-      "invoice": "Сырок «Простоквашино» сгущёнка",
-      "photo": ""
+      "invoice": "Сырок «Простоквашино» сгущёнка"
     },
     {
       "id": "curd5",
@@ -454,8 +415,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сырок глазированный «Савушкин» ваниль",
       "size": "40 г",
       "price": 45,
-      "invoice": "Сырок «Савушкин» ваниль",
-      "photo": ""
+      "invoice": "Сырок «Савушкин» ваниль"
     },
     {
       "id": "meat1",
@@ -464,8 +424,7 @@ window.KORZINKA_CATALOG = {
       "name": "Филе куриной грудки охлаждённое",
       "size": "1 кг",
       "price": 450,
-      "invoice": "Филе куриной грудки, 1 кг",
-      "photo": ""
+      "invoice": "Филе куриной грудки, 1 кг"
     },
     {
       "id": "meat2",
@@ -474,8 +433,7 @@ window.KORZINKA_CATALOG = {
       "name": "Бедро куриное охлаждённое",
       "size": "1 кг",
       "price": 330,
-      "invoice": "Бедро куриное, 1 кг",
-      "photo": ""
+      "invoice": "Бедро куриное, 1 кг"
     },
     {
       "id": "meat3",
@@ -484,8 +442,7 @@ window.KORZINKA_CATALOG = {
       "name": "Лопатка свиная бескостная охлаждённая",
       "size": "1 кг",
       "price": 450,
-      "invoice": "Лопатка свиная, 1 кг",
-      "photo": ""
+      "invoice": "Лопатка свиная, 1 кг"
     },
     {
       "id": "meat4",
@@ -494,8 +451,7 @@ window.KORZINKA_CATALOG = {
       "name": "Говядина для тушения охлаждённая",
       "size": "1 кг",
       "price": 850,
-      "invoice": "Говядина для тушения, 1 кг",
-      "photo": ""
+      "invoice": "Говядина для тушения, 1 кг"
     },
     {
       "id": "meat5",
@@ -504,8 +460,7 @@ window.KORZINKA_CATALOG = {
       "name": "Филе грудки индейки охлаждённое",
       "size": "1 кг",
       "price": 650,
-      "invoice": "Филе грудки индейки, 1 кг",
-      "photo": ""
+      "invoice": "Филе грудки индейки, 1 кг"
     },
     {
       "id": "sausage1",
@@ -514,8 +469,7 @@ window.KORZINKA_CATALOG = {
       "name": "Колбаса «Докторская» варёная",
       "size": "400 г",
       "price": 330,
-      "invoice": "Колбаса «Докторская»",
-      "photo": ""
+      "invoice": "Колбаса «Докторская»"
     },
     {
       "id": "sausage2",
@@ -524,8 +478,7 @@ window.KORZINKA_CATALOG = {
       "name": "Колбаса «Молочная» варёная",
       "size": "400 г",
       "price": 280,
-      "invoice": "Колбаса «Молочная»",
-      "photo": ""
+      "invoice": "Колбаса «Молочная»"
     },
     {
       "id": "sausage3",
@@ -534,8 +487,7 @@ window.KORZINKA_CATALOG = {
       "name": "Колбаса «Краковская» полукопчёная",
       "size": "300 г",
       "price": 350,
-      "invoice": "Колбаса «Краковская»",
-      "photo": ""
+      "invoice": "Колбаса «Краковская»"
     },
     {
       "id": "sausage4",
@@ -544,8 +496,7 @@ window.KORZINKA_CATALOG = {
       "name": "Колбаса «Сервелат Финский» варёно-копчёная",
       "size": "300 г",
       "price": 360,
-      "invoice": "Колбаса «Сервелат Финский»",
-      "photo": ""
+      "invoice": "Колбаса «Сервелат Финский»"
     },
     {
       "id": "sausage5",
@@ -554,8 +505,7 @@ window.KORZINKA_CATALOG = {
       "name": "Колбаса «Салями» сырокопчёная, нарезка",
       "size": "100 г",
       "price": 200,
-      "invoice": "Колбаса «Салями» нарезка",
-      "photo": ""
+      "invoice": "Колбаса «Салями» нарезка"
     },
     {
       "id": "frank1",
@@ -564,8 +514,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сосиски «Папа может» молочные",
       "size": "350 г",
       "price": 240,
-      "invoice": "Сосиски «Папа может»",
-      "photo": ""
+      "invoice": "Сосиски «Папа может»"
     },
     {
       "id": "frank2",
@@ -574,8 +523,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сосиски «Клинский» молочные",
       "size": "470 г",
       "price": 350,
-      "invoice": "Сосиски «Клинский»",
-      "photo": ""
+      "invoice": "Сосиски «Клинский»"
     },
     {
       "id": "frank3",
@@ -584,8 +532,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сосиски «Дымов» молочные",
       "size": "464 г",
       "price": 370,
-      "invoice": "Сосиски «Дымов»",
-      "photo": ""
+      "invoice": "Сосиски «Дымов»"
     },
     {
       "id": "frank4",
@@ -594,8 +541,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сосиски «Вязанка» сливочные",
       "size": "450 г",
       "price": 300,
-      "invoice": "Сосиски «Вязанка»",
-      "photo": ""
+      "invoice": "Сосиски «Вязанка»"
     },
     {
       "id": "frank5",
@@ -604,8 +550,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сосиски «Велком» молочные",
       "size": "440 г",
       "price": 390,
-      "invoice": "Сосиски «Велком»",
-      "photo": ""
+      "invoice": "Сосиски «Велком»"
     },
     {
       "id": "smoked1",
@@ -614,8 +559,7 @@ window.KORZINKA_CATALOG = {
       "name": "Грудинка свиная варёно-копчёная",
       "size": "300 г",
       "price": 330,
-      "invoice": "Грудинка свиная в/к",
-      "photo": ""
+      "invoice": "Грудинка свиная в/к"
     },
     {
       "id": "smoked2",
@@ -624,8 +568,7 @@ window.KORZINKA_CATALOG = {
       "name": "Карбонад свиной копчёно-варёный",
       "size": "300 г",
       "price": 360,
-      "invoice": "Карбонад свиной к/в",
-      "photo": ""
+      "invoice": "Карбонад свиной к/в"
     },
     {
       "id": "smoked3",
@@ -634,8 +577,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шейка свиная копчёно-варёная",
       "size": "300 г",
       "price": 390,
-      "invoice": "Шейка свиная к/в",
-      "photo": ""
+      "invoice": "Шейка свиная к/в"
     },
     {
       "id": "smoked4",
@@ -644,8 +586,7 @@ window.KORZINKA_CATALOG = {
       "name": "Бекон сырокопчёный, нарезка",
       "size": "200 г",
       "price": 280,
-      "invoice": "Бекон сырокопчёный",
-      "photo": ""
+      "invoice": "Бекон сырокопчёный"
     },
     {
       "id": "smoked5",
@@ -654,8 +595,7 @@ window.KORZINKA_CATALOG = {
       "name": "Окорочок куриный копчёный",
       "size": "350 г",
       "price": 230,
-      "invoice": "Окорочок куриный копчёный",
-      "photo": ""
+      "invoice": "Окорочок куриный копчёный"
     },
     {
       "id": "semi_meat1",
@@ -664,8 +604,7 @@ window.KORZINKA_CATALOG = {
       "name": "Купаты свиные охлаждённые",
       "size": "400 г",
       "price": 280,
-      "invoice": "Купаты свиные",
-      "photo": ""
+      "invoice": "Купаты свиные"
     },
     {
       "id": "semi_meat2",
@@ -674,8 +613,7 @@ window.KORZINKA_CATALOG = {
       "name": "Колбаски куриные для жарки",
       "size": "400 г",
       "price": 250,
-      "invoice": "Колбаски куриные для жарки",
-      "photo": ""
+      "invoice": "Колбаски куриные для жарки"
     },
     {
       "id": "semi_meat3",
@@ -684,8 +622,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шашлык свиной в маринаде",
       "size": "1 кг",
       "price": 650,
-      "invoice": "Шашлык свиной, 1 кг",
-      "photo": ""
+      "invoice": "Шашлык свиной, 1 кг"
     },
     {
       "id": "semi_meat4",
@@ -694,8 +631,7 @@ window.KORZINKA_CATALOG = {
       "name": "Фарш «Домашний» свино-говяжий",
       "size": "400 г",
       "price": 280,
-      "invoice": "Фарш «Домашний»",
-      "photo": ""
+      "invoice": "Фарш «Домашний»"
     },
     {
       "id": "semi_meat5",
@@ -704,8 +640,7 @@ window.KORZINKA_CATALOG = {
       "name": "Стейк из индейки охлаждённый",
       "size": "500 г",
       "price": 370,
-      "invoice": "Стейк из индейки",
-      "photo": ""
+      "invoice": "Стейк из индейки"
     },
     {
       "id": "culinary_meat1",
@@ -714,8 +649,7 @@ window.KORZINKA_CATALOG = {
       "name": "Буженина запечённая",
       "size": "250 г",
       "price": 350,
-      "invoice": "Буженина запечённая",
-      "photo": ""
+      "invoice": "Буженина запечённая"
     },
     {
       "id": "culinary_meat2",
@@ -724,8 +658,7 @@ window.KORZINKA_CATALOG = {
       "name": "Рулет куриный запечённый",
       "size": "300 г",
       "price": 280,
-      "invoice": "Рулет куриный запечённый",
-      "photo": ""
+      "invoice": "Рулет куриный запечённый"
     },
     {
       "id": "culinary_meat3",
@@ -734,8 +667,7 @@ window.KORZINKA_CATALOG = {
       "name": "Ростбиф, нарезка",
       "size": "150 г",
       "price": 450,
-      "invoice": "Ростбиф нарезка",
-      "photo": ""
+      "invoice": "Ростбиф нарезка"
     },
     {
       "id": "culinary_meat4",
@@ -744,8 +676,7 @@ window.KORZINKA_CATALOG = {
       "name": "Котлеты куриные жареные",
       "size": "250 г",
       "price": 220,
-      "invoice": "Котлеты куриные жареные",
-      "photo": ""
+      "invoice": "Котлеты куриные жареные"
     },
     {
       "id": "culinary_meat5",
@@ -754,8 +685,7 @@ window.KORZINKA_CATALOG = {
       "name": "Тефтели мясные в соусе",
       "size": "300 г",
       "price": 250,
-      "invoice": "Тефтели мясные в соусе",
-      "photo": ""
+      "invoice": "Тефтели мясные в соусе"
     },
     {
       "id": "fresh_fish1",
@@ -764,8 +694,7 @@ window.KORZINKA_CATALOG = {
       "name": "Форель охлаждённая потрошёная",
       "size": "1 кг",
       "price": 1250,
-      "invoice": "Форель охлаждённая, 1 кг",
-      "photo": ""
+      "invoice": "Форель охлаждённая, 1 кг"
     },
     {
       "id": "fresh_fish2",
@@ -774,8 +703,7 @@ window.KORZINKA_CATALOG = {
       "name": "Лосось охлаждённый, стейк",
       "size": "1 кг",
       "price": 2300,
-      "invoice": "Лосось стейк, 1 кг",
-      "photo": ""
+      "invoice": "Лосось стейк, 1 кг"
     },
     {
       "id": "fresh_fish3",
@@ -784,8 +712,7 @@ window.KORZINKA_CATALOG = {
       "name": "Дорадо охлаждённая",
       "size": "1 кг",
       "price": 1100,
-      "invoice": "Дорадо охлаждённая, 1 кг",
-      "photo": ""
+      "invoice": "Дорадо охлаждённая, 1 кг"
     },
     {
       "id": "fresh_fish4",
@@ -794,8 +721,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сибас охлаждённый",
       "size": "1 кг",
       "price": 1150,
-      "invoice": "Сибас охлаждённый, 1 кг",
-      "photo": ""
+      "invoice": "Сибас охлаждённый, 1 кг"
     },
     {
       "id": "fresh_fish5",
@@ -804,8 +730,7 @@ window.KORZINKA_CATALOG = {
       "name": "Карп охлаждённый",
       "size": "1 кг",
       "price": 400,
-      "invoice": "Карп охлаждённый, 1 кг",
-      "photo": ""
+      "invoice": "Карп охлаждённый, 1 кг"
     },
     {
       "id": "frozen_fish1",
@@ -814,8 +739,7 @@ window.KORZINKA_CATALOG = {
       "name": "Минтай потрошёный без головы",
       "size": "1 кг",
       "price": 320,
-      "invoice": "Минтай замороженный, 1 кг",
-      "photo": ""
+      "invoice": "Минтай замороженный, 1 кг"
     },
     {
       "id": "frozen_fish2",
@@ -824,8 +748,7 @@ window.KORZINKA_CATALOG = {
       "name": "Хек, тушка",
       "size": "1 кг",
       "price": 450,
-      "invoice": "Хек тушка, 1 кг",
-      "photo": ""
+      "invoice": "Хек тушка, 1 кг"
     },
     {
       "id": "frozen_fish3",
@@ -834,8 +757,7 @@ window.KORZINKA_CATALOG = {
       "name": "Горбуша потрошёная без головы",
       "size": "1 кг",
       "price": 550,
-      "invoice": "Горбуша замороженная, 1 кг",
-      "photo": ""
+      "invoice": "Горбуша замороженная, 1 кг"
     },
     {
       "id": "frozen_fish4",
@@ -844,8 +766,7 @@ window.KORZINKA_CATALOG = {
       "name": "Скумбрия неразделанная",
       "size": "1 кг",
       "price": 450,
-      "invoice": "Скумбрия замороженная, 1 кг",
-      "photo": ""
+      "invoice": "Скумбрия замороженная, 1 кг"
     },
     {
       "id": "frozen_fish5",
@@ -854,8 +775,7 @@ window.KORZINKA_CATALOG = {
       "name": "Треска, филе",
       "size": "500 г",
       "price": 650,
-      "invoice": "Треска филе, 500 г",
-      "photo": ""
+      "invoice": "Треска филе, 500 г"
     },
     {
       "id": "salted_fish1",
@@ -864,8 +784,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сельдь слабосолёная целая",
       "size": "1 кг",
       "price": 350,
-      "invoice": "Сельдь слабосолёная, 1 кг",
-      "photo": ""
+      "invoice": "Сельдь слабосолёная, 1 кг"
     },
     {
       "id": "salted_fish2",
@@ -874,8 +793,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сёмга слабосолёная, филе",
       "size": "150 г",
       "price": 550,
-      "invoice": "Сёмга слабосолёная, 150 г",
-      "photo": ""
+      "invoice": "Сёмга слабосолёная, 150 г"
     },
     {
       "id": "salted_fish3",
@@ -884,8 +802,7 @@ window.KORZINKA_CATALOG = {
       "name": "Форель слабосолёная, ломтики",
       "size": "150 г",
       "price": 450,
-      "invoice": "Форель слабосолёная, 150 г",
-      "photo": ""
+      "invoice": "Форель слабосолёная, 150 г"
     },
     {
       "id": "salted_fish4",
@@ -894,8 +811,7 @@ window.KORZINKA_CATALOG = {
       "name": "Горбуша солёная, филе",
       "size": "200 г",
       "price": 330,
-      "invoice": "Горбуша солёная, 200 г",
-      "photo": ""
+      "invoice": "Горбуша солёная, 200 г"
     },
     {
       "id": "salted_fish5",
@@ -904,8 +820,7 @@ window.KORZINKA_CATALOG = {
       "name": "Кета слабосолёная, филе",
       "size": "200 г",
       "price": 400,
-      "invoice": "Кета слабосолёная, 200 г",
-      "photo": ""
+      "invoice": "Кета слабосолёная, 200 г"
     },
     {
       "id": "smoked_fish1",
@@ -914,8 +829,7 @@ window.KORZINKA_CATALOG = {
       "name": "Скумбрия холодного копчения",
       "size": "1 кг",
       "price": 850,
-      "invoice": "Скумбрия х/к, 1 кг",
-      "photo": ""
+      "invoice": "Скумбрия х/к, 1 кг"
     },
     {
       "id": "smoked_fish2",
@@ -924,8 +838,7 @@ window.KORZINKA_CATALOG = {
       "name": "Горбуша горячего копчения",
       "size": "1 кг",
       "price": 950,
-      "invoice": "Горбуша г/к, 1 кг",
-      "photo": ""
+      "invoice": "Горбуша г/к, 1 кг"
     },
     {
       "id": "smoked_fish3",
@@ -934,8 +847,7 @@ window.KORZINKA_CATALOG = {
       "name": "Зубатка горячего копчения, кусок",
       "size": "300 г",
       "price": 390,
-      "invoice": "Зубатка г/к, 300 г",
-      "photo": ""
+      "invoice": "Зубатка г/к, 300 г"
     },
     {
       "id": "smoked_fish4",
@@ -944,8 +856,7 @@ window.KORZINKA_CATALOG = {
       "name": "Салака горячего копчения",
       "size": "300 г",
       "price": 180,
-      "invoice": "Салака г/к, 300 г",
-      "photo": ""
+      "invoice": "Салака г/к, 300 г"
     },
     {
       "id": "smoked_fish5",
@@ -954,8 +865,7 @@ window.KORZINKA_CATALOG = {
       "name": "Форель холодного копчения, нарезка",
       "size": "100 г",
       "price": 400,
-      "invoice": "Форель х/к, 100 г",
-      "photo": ""
+      "invoice": "Форель х/к, 100 г"
     },
     {
       "id": "caviar1",
@@ -964,8 +874,7 @@ window.KORZINKA_CATALOG = {
       "name": "Икра горбуши зернистая",
       "size": "95 г",
       "price": 950,
-      "invoice": "Икра горбуши, 95 г",
-      "photo": ""
+      "invoice": "Икра горбуши, 95 г"
     },
     {
       "id": "caviar2",
@@ -974,8 +883,7 @@ window.KORZINKA_CATALOG = {
       "name": "Икра кеты зернистая",
       "size": "100 г",
       "price": 1200,
-      "invoice": "Икра кеты, 100 г",
-      "photo": ""
+      "invoice": "Икра кеты, 100 г"
     },
     {
       "id": "caviar3",
@@ -984,8 +892,7 @@ window.KORZINKA_CATALOG = {
       "name": "Икра нерки зернистая",
       "size": "95 г",
       "price": 1050,
-      "invoice": "Икра нерки, 95 г",
-      "photo": ""
+      "invoice": "Икра нерки, 95 г"
     },
     {
       "id": "caviar4",
@@ -994,8 +901,7 @@ window.KORZINKA_CATALOG = {
       "name": "Икра минтая солёная",
       "size": "130 г",
       "price": 180,
-      "invoice": "Икра минтая, 130 г",
-      "photo": ""
+      "invoice": "Икра минтая, 130 г"
     },
     {
       "id": "caviar5",
@@ -1004,8 +910,7 @@ window.KORZINKA_CATALOG = {
       "name": "Икра трески стерилизованная",
       "size": "120 г",
       "price": 170,
-      "invoice": "Икра трески, 120 г",
-      "photo": ""
+      "invoice": "Икра трески, 120 г"
     },
     {
       "id": "canned_fish1",
@@ -1014,8 +919,7 @@ window.KORZINKA_CATALOG = {
       "name": "Горбуша натуральная «Доброфлот»",
       "size": "245 г",
       "price": 250,
-      "invoice": "Горбуша «Доброфлот»",
-      "photo": ""
+      "invoice": "Горбуша «Доброфлот»"
     },
     {
       "id": "canned_fish2",
@@ -1024,8 +928,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сайра тихоокеанская натуральная",
       "size": "240 г",
       "price": 280,
-      "invoice": "Сайра натуральная",
-      "photo": ""
+      "invoice": "Сайра натуральная"
     },
     {
       "id": "canned_fish3",
@@ -1034,8 +937,7 @@ window.KORZINKA_CATALOG = {
       "name": "Тунец натуральный «Фортуна»",
       "size": "185 г",
       "price": 240,
-      "invoice": "Тунец «Фортуна»",
-      "photo": ""
+      "invoice": "Тунец «Фортуна»"
     },
     {
       "id": "canned_fish4",
@@ -1044,8 +946,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шпроты в масле «Барс»",
       "size": "175 г",
       "price": 190,
-      "invoice": "Шпроты в масле «Барс»",
-      "photo": ""
+      "invoice": "Шпроты в масле «Барс»"
     },
     {
       "id": "canned_fish5",
@@ -1054,8 +955,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сардина атлантическая в масле",
       "size": "240 г",
       "price": 170,
-      "invoice": "Сардина в масле",
-      "photo": ""
+      "invoice": "Сардина в масле"
     },
     {
       "id": "preserves_fish1",
@@ -1064,8 +964,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сельдь «Матиас», филе в масле",
       "size": "250 г",
       "price": 230,
-      "invoice": "Сельдь «Матиас»",
-      "photo": ""
+      "invoice": "Сельдь «Матиас»"
     },
     {
       "id": "preserves_fish2",
@@ -1074,8 +973,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сельдь в винной заливке",
       "size": "300 г",
       "price": 240,
-      "invoice": "Сельдь в винной заливке",
-      "photo": ""
+      "invoice": "Сельдь в винной заливке"
     },
     {
       "id": "preserves_fish3",
@@ -1084,8 +982,7 @@ window.KORZINKA_CATALOG = {
       "name": "Скумбрия, филе в масле",
       "size": "200 г",
       "price": 260,
-      "invoice": "Скумбрия филе в масле",
-      "photo": ""
+      "invoice": "Скумбрия филе в масле"
     },
     {
       "id": "preserves_fish4",
@@ -1094,8 +991,7 @@ window.KORZINKA_CATALOG = {
       "name": "Килька пряного посола",
       "size": "400 г",
       "price": 190,
-      "invoice": "Килька пряного посола",
-      "photo": ""
+      "invoice": "Килька пряного посола"
     },
     {
       "id": "preserves_fish5",
@@ -1104,8 +1000,7 @@ window.KORZINKA_CATALOG = {
       "name": "Анчоус, филе в масле",
       "size": "100 г",
       "price": 350,
-      "invoice": "Анчоус филе в масле",
-      "photo": ""
+      "invoice": "Анчоус филе в масле"
     },
     {
       "id": "seafood1",
@@ -1114,8 +1009,7 @@ window.KORZINKA_CATALOG = {
       "name": "Креветки варёно-мороженые 90/120",
       "size": "1 кг",
       "price": 850,
-      "invoice": "Креветки в/м, 1 кг",
-      "photo": ""
+      "invoice": "Креветки в/м, 1 кг"
     },
     {
       "id": "seafood2",
@@ -1124,8 +1018,7 @@ window.KORZINKA_CATALOG = {
       "name": "Креветки королевские",
       "size": "500 г",
       "price": 700,
-      "invoice": "Креветки королевские, 500 г",
-      "photo": ""
+      "invoice": "Креветки королевские, 500 г"
     },
     {
       "id": "seafood3",
@@ -1134,8 +1027,7 @@ window.KORZINKA_CATALOG = {
       "name": "Кальмар очищенный замороженный",
       "size": "500 г",
       "price": 450,
-      "invoice": "Кальмар очищенный, 500 г",
-      "photo": ""
+      "invoice": "Кальмар очищенный, 500 г"
     },
     {
       "id": "seafood4",
@@ -1144,8 +1036,7 @@ window.KORZINKA_CATALOG = {
       "name": "Мидии, мясо замороженное",
       "size": "500 г",
       "price": 400,
-      "invoice": "Мидии мясо, 500 г",
-      "photo": ""
+      "invoice": "Мидии мясо, 500 г"
     },
     {
       "id": "seafood5",
@@ -1154,8 +1045,7 @@ window.KORZINKA_CATALOG = {
       "name": "Морской коктейль замороженный",
       "size": "500 г",
       "price": 450,
-      "invoice": "Морской коктейль, 500 г",
-      "photo": ""
+      "invoice": "Морской коктейль, 500 г"
     },
     {
       "id": "bread1",
@@ -1164,8 +1054,7 @@ window.KORZINKA_CATALOG = {
       "name": "Хлеб «Дарницкий»",
       "size": "700 г",
       "price": 75,
-      "invoice": "Хлеб «Дарницкий»",
-      "photo": ""
+      "invoice": "Хлеб «Дарницкий»"
     },
     {
       "id": "bread2",
@@ -1174,8 +1063,7 @@ window.KORZINKA_CATALOG = {
       "name": "Хлеб «Бородинский»",
       "size": "400 г",
       "price": 85,
-      "invoice": "Хлеб «Бородинский»",
-      "photo": ""
+      "invoice": "Хлеб «Бородинский»"
     },
     {
       "id": "bread3",
@@ -1184,8 +1072,7 @@ window.KORZINKA_CATALOG = {
       "name": "Хлеб пшеничный формовой",
       "size": "500 г",
       "price": 65,
-      "invoice": "Хлеб пшеничный формовой",
-      "photo": ""
+      "invoice": "Хлеб пшеничный формовой"
     },
     {
       "id": "bread4",
@@ -1194,8 +1081,7 @@ window.KORZINKA_CATALOG = {
       "name": "Хлеб тостовый «Харрис»",
       "size": "470 г",
       "price": 170,
-      "invoice": "Хлеб тостовый «Харрис»",
-      "photo": ""
+      "invoice": "Хлеб тостовый «Харрис»"
     },
     {
       "id": "bread5",
@@ -1204,8 +1090,7 @@ window.KORZINKA_CATALOG = {
       "name": "Хлеб зерновой",
       "size": "350 г",
       "price": 120,
-      "invoice": "Хлеб зерновой",
-      "photo": "bread"
+      "invoice": "Хлеб зерновой"
     },
     {
       "id": "baguette1",
@@ -1214,8 +1099,7 @@ window.KORZINKA_CATALOG = {
       "name": "Багет французский",
       "size": "250 г",
       "price": 70,
-      "invoice": "Багет французский",
-      "photo": ""
+      "invoice": "Багет французский"
     },
     {
       "id": "baguette2",
@@ -1224,8 +1108,7 @@ window.KORZINKA_CATALOG = {
       "name": "Багет чесночный",
       "size": "160 г",
       "price": 90,
-      "invoice": "Багет чесночный",
-      "photo": ""
+      "invoice": "Багет чесночный"
     },
     {
       "id": "baguette3",
@@ -1234,8 +1117,7 @@ window.KORZINKA_CATALOG = {
       "name": "Багет с сыром",
       "size": "200 г",
       "price": 110,
-      "invoice": "Багет с сыром",
-      "photo": ""
+      "invoice": "Багет с сыром"
     },
     {
       "id": "baguette4",
@@ -1244,8 +1126,7 @@ window.KORZINKA_CATALOG = {
       "name": "Багет ржаной",
       "size": "250 г",
       "price": 85,
-      "invoice": "Багет ржаной",
-      "photo": ""
+      "invoice": "Багет ржаной"
     },
     {
       "id": "baguette5",
@@ -1254,8 +1135,7 @@ window.KORZINKA_CATALOG = {
       "name": "Багет с отрубями",
       "size": "250 г",
       "price": 90,
-      "invoice": "Багет с отрубями",
-      "photo": ""
+      "invoice": "Багет с отрубями"
     },
     {
       "id": "bun1",
@@ -1264,8 +1144,7 @@ window.KORZINKA_CATALOG = {
       "name": "Булочка с маком",
       "size": "100 г",
       "price": 50,
-      "invoice": "Булочка с маком",
-      "photo": ""
+      "invoice": "Булочка с маком"
     },
     {
       "id": "bun2",
@@ -1274,8 +1153,7 @@ window.KORZINKA_CATALOG = {
       "name": "Булочка с корицей",
       "size": "100 г",
       "price": 65,
-      "invoice": "Булочка с корицей",
-      "photo": ""
+      "invoice": "Булочка с корицей"
     },
     {
       "id": "bun3",
@@ -1284,8 +1162,7 @@ window.KORZINKA_CATALOG = {
       "name": "Булочка с изюмом",
       "size": "100 г",
       "price": 50,
-      "invoice": "Булочка с изюмом",
-      "photo": ""
+      "invoice": "Булочка с изюмом"
     },
     {
       "id": "bun4",
@@ -1294,8 +1171,7 @@ window.KORZINKA_CATALOG = {
       "name": "Булочка с повидлом",
       "size": "100 г",
       "price": 50,
-      "invoice": "Булочка с повидлом",
-      "photo": ""
+      "invoice": "Булочка с повидлом"
     },
     {
       "id": "bun5",
@@ -1304,8 +1180,7 @@ window.KORZINKA_CATALOG = {
       "name": "Плюшка сахарная",
       "size": "100 г",
       "price": 45,
-      "invoice": "Плюшка сахарная",
-      "photo": ""
+      "invoice": "Плюшка сахарная"
     },
     {
       "id": "cookie_b1",
@@ -1314,8 +1189,7 @@ window.KORZINKA_CATALOG = {
       "name": "Печенье «Юбилейное» традиционное",
       "size": "112 г",
       "price": 55,
-      "invoice": "Печенье «Юбилейное»",
-      "photo": ""
+      "invoice": "Печенье «Юбилейное»"
     },
     {
       "id": "cookie_b2",
@@ -1324,8 +1198,7 @@ window.KORZINKA_CATALOG = {
       "name": "Печенье «Любятово» топлёное молоко",
       "size": "267 г",
       "price": 110,
-      "invoice": "Печенье «Любятово»",
-      "photo": ""
+      "invoice": "Печенье «Любятово»"
     },
     {
       "id": "cookie_b3",
@@ -1334,8 +1207,7 @@ window.KORZINKA_CATALOG = {
       "name": "Печенье «Посиделкино» овсяное",
       "size": "310 г",
       "price": 130,
-      "invoice": "Печенье «Посиделкино» овсяное",
-      "photo": ""
+      "invoice": "Печенье «Посиделкино» овсяное"
     },
     {
       "id": "cookie_b4",
@@ -1344,8 +1216,7 @@ window.KORZINKA_CATALOG = {
       "name": "Печенье «Орео» оригинальное",
       "size": "95 г",
       "price": 110,
-      "invoice": "Печенье «Орео»",
-      "photo": ""
+      "invoice": "Печенье «Орео»"
     },
     {
       "id": "cookie_b5",
@@ -1354,8 +1225,7 @@ window.KORZINKA_CATALOG = {
       "name": "Печенье «Яшкино» затяжное",
       "size": "180 г",
       "price": 65,
-      "invoice": "Печенье «Яшкино» затяжное",
-      "photo": ""
+      "invoice": "Печенье «Яшкино» затяжное"
     },
     {
       "id": "gingerbread1",
@@ -1364,8 +1234,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пряники «Посиделкино» классические",
       "size": "350 г",
       "price": 130,
-      "invoice": "Пряники «Посиделкино»",
-      "photo": ""
+      "invoice": "Пряники «Посиделкино»"
     },
     {
       "id": "gingerbread2",
@@ -1374,8 +1243,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пряники «Хлебный Дом» шоколадные",
       "size": "400 г",
       "price": 160,
-      "invoice": "Пряники «Хлебный Дом»",
-      "photo": ""
+      "invoice": "Пряники «Хлебный Дом»"
     },
     {
       "id": "gingerbread3",
@@ -1384,8 +1252,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пряники мятные",
       "size": "350 г",
       "price": 110,
-      "invoice": "Пряники мятные",
-      "photo": ""
+      "invoice": "Пряники мятные"
     },
     {
       "id": "gingerbread4",
@@ -1394,8 +1261,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пряники с варёной сгущёнкой",
       "size": "300 г",
       "price": 140,
-      "invoice": "Пряники со сгущёнкой",
-      "photo": ""
+      "invoice": "Пряники со сгущёнкой"
     },
     {
       "id": "gingerbread5",
@@ -1404,8 +1270,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пряник тульский с начинкой",
       "size": "140 г",
       "price": 85,
-      "invoice": "Пряник тульский",
-      "photo": ""
+      "invoice": "Пряник тульский"
     },
     {
       "id": "cake_b1",
@@ -1414,8 +1279,7 @@ window.KORZINKA_CATALOG = {
       "name": "Торт «Медовик»",
       "size": "500 г",
       "price": 550,
-      "invoice": "Торт «Медовик»",
-      "photo": ""
+      "invoice": "Торт «Медовик»"
     },
     {
       "id": "cake_b2",
@@ -1424,8 +1288,7 @@ window.KORZINKA_CATALOG = {
       "name": "Торт «Наполеон»",
       "size": "500 г",
       "price": 600,
-      "invoice": "Торт «Наполеон»",
-      "photo": ""
+      "invoice": "Торт «Наполеон»"
     },
     {
       "id": "cake_b3",
@@ -1434,8 +1297,7 @@ window.KORZINKA_CATALOG = {
       "name": "Торт «Прага»",
       "size": "600 г",
       "price": 750,
-      "invoice": "Торт «Прага»",
-      "photo": ""
+      "invoice": "Торт «Прага»"
     },
     {
       "id": "cake_b4",
@@ -1444,8 +1306,7 @@ window.KORZINKA_CATALOG = {
       "name": "Торт «Птичье молоко»",
       "size": "500 г",
       "price": 650,
-      "invoice": "Торт «Птичье молоко»",
-      "photo": ""
+      "invoice": "Торт «Птичье молоко»"
     },
     {
       "id": "cake_b5",
@@ -1454,8 +1315,7 @@ window.KORZINKA_CATALOG = {
       "name": "Торт «Сметанник»",
       "size": "500 г",
       "price": 500,
-      "invoice": "Торт «Сметанник»",
-      "photo": ""
+      "invoice": "Торт «Сметанник»"
     },
     {
       "id": "pastry1",
@@ -1464,8 +1324,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пирожное «Картошка»",
       "size": "80 г",
       "price": 75,
-      "invoice": "Пирожное «Картошка»",
-      "photo": ""
+      "invoice": "Пирожное «Картошка»"
     },
     {
       "id": "pastry2",
@@ -1474,8 +1333,7 @@ window.KORZINKA_CATALOG = {
       "name": "Эклер с заварным кремом",
       "size": "70 г",
       "price": 90,
-      "invoice": "Эклер с заварным кремом",
-      "photo": ""
+      "invoice": "Эклер с заварным кремом"
     },
     {
       "id": "pastry3",
@@ -1484,8 +1342,7 @@ window.KORZINKA_CATALOG = {
       "name": "Корзиночка с белковым кремом",
       "size": "80 г",
       "price": 85,
-      "invoice": "Корзиночка с кремом",
-      "photo": ""
+      "invoice": "Корзиночка с кремом"
     },
     {
       "id": "pastry4",
@@ -1494,8 +1351,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пирожное «Наполеон»",
       "size": "100 г",
       "price": 110,
-      "invoice": "Пирожное «Наполеон»",
-      "photo": ""
+      "invoice": "Пирожное «Наполеон»"
     },
     {
       "id": "pastry5",
@@ -1504,8 +1360,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пирожное «Буше»",
       "size": "70 г",
       "price": 95,
-      "invoice": "Пирожное «Буше»",
-      "photo": ""
+      "invoice": "Пирожное «Буше»"
     },
     {
       "id": "veg1",
@@ -1514,8 +1369,7 @@ window.KORZINKA_CATALOG = {
       "name": "Картофель мытый",
       "size": "1 кг",
       "price": 65,
-      "invoice": "Картофель мытый, 1 кг",
-      "photo": ""
+      "invoice": "Картофель мытый, 1 кг"
     },
     {
       "id": "veg2",
@@ -1524,8 +1378,7 @@ window.KORZINKA_CATALOG = {
       "name": "Морковь",
       "size": "1 кг",
       "price": 55,
-      "invoice": "Морковь, 1 кг",
-      "photo": "carrots"
+      "invoice": "Морковь, 1 кг"
     },
     {
       "id": "veg3",
@@ -1534,8 +1387,7 @@ window.KORZINKA_CATALOG = {
       "name": "Лук репчатый",
       "size": "1 кг",
       "price": 55,
-      "invoice": "Лук репчатый, 1 кг",
-      "photo": ""
+      "invoice": "Лук репчатый, 1 кг"
     },
     {
       "id": "veg4",
@@ -1544,8 +1396,7 @@ window.KORZINKA_CATALOG = {
       "name": "Огурцы короткоплодные",
       "size": "1 кг",
       "price": 230,
-      "invoice": "Огурцы, 1 кг",
-      "photo": ""
+      "invoice": "Огурцы, 1 кг"
     },
     {
       "id": "veg5",
@@ -1554,8 +1405,7 @@ window.KORZINKA_CATALOG = {
       "name": "Томаты сливовидные",
       "size": "1 кг",
       "price": 250,
-      "invoice": "Томаты сливовидные, 1 кг",
-      "photo": "tomatoes"
+      "invoice": "Томаты сливовидные, 1 кг"
     },
     {
       "id": "fruit1",
@@ -1564,8 +1414,7 @@ window.KORZINKA_CATALOG = {
       "name": "Яблоки «Гала»",
       "size": "1 кг",
       "price": 160,
-      "invoice": "Яблоки «Гала», 1 кг",
-      "photo": "apples"
+      "invoice": "Яблоки «Гала», 1 кг"
     },
     {
       "id": "fruit2",
@@ -1574,8 +1423,7 @@ window.KORZINKA_CATALOG = {
       "name": "Бананы",
       "size": "1 кг",
       "price": 150,
-      "invoice": "Бананы, 1 кг",
-      "photo": "bananas"
+      "invoice": "Бананы, 1 кг"
     },
     {
       "id": "fruit3",
@@ -1584,8 +1432,7 @@ window.KORZINKA_CATALOG = {
       "name": "Апельсины",
       "size": "1 кг",
       "price": 180,
-      "invoice": "Апельсины, 1 кг",
-      "photo": ""
+      "invoice": "Апельсины, 1 кг"
     },
     {
       "id": "fruit4",
@@ -1594,8 +1441,7 @@ window.KORZINKA_CATALOG = {
       "name": "Груши «Конференция»",
       "size": "1 кг",
       "price": 280,
-      "invoice": "Груши «Конференция», 1 кг",
-      "photo": ""
+      "invoice": "Груши «Конференция», 1 кг"
     },
     {
       "id": "fruit5",
@@ -1604,8 +1450,7 @@ window.KORZINKA_CATALOG = {
       "name": "Мандарины",
       "size": "1 кг",
       "price": 220,
-      "invoice": "Мандарины, 1 кг",
-      "photo": ""
+      "invoice": "Мандарины, 1 кг"
     },
     {
       "id": "mush1",
@@ -1614,8 +1459,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шампиньоны белые",
       "size": "250 г",
       "price": 130,
-      "invoice": "Шампиньоны белые, 250 г",
-      "photo": ""
+      "invoice": "Шампиньоны белые, 250 г"
     },
     {
       "id": "mush2",
@@ -1624,8 +1468,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шампиньоны королевские",
       "size": "250 г",
       "price": 160,
-      "invoice": "Шампиньоны королевские, 250 г",
-      "photo": ""
+      "invoice": "Шампиньоны королевские, 250 г"
     },
     {
       "id": "mush3",
@@ -1634,8 +1477,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вешенки",
       "size": "300 г",
       "price": 160,
-      "invoice": "Вешенки, 300 г",
-      "photo": ""
+      "invoice": "Вешенки, 300 г"
     },
     {
       "id": "mush4",
@@ -1644,8 +1486,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шиитаке",
       "size": "150 г",
       "price": 280,
-      "invoice": "Шиитаке, 150 г",
-      "photo": ""
+      "invoice": "Шиитаке, 150 г"
     },
     {
       "id": "mush5",
@@ -1654,8 +1495,7 @@ window.KORZINKA_CATALOG = {
       "name": "Эринги",
       "size": "200 г",
       "price": 250,
-      "invoice": "Эринги, 200 г",
-      "photo": ""
+      "invoice": "Эринги, 200 г"
     },
     {
       "id": "pickle1",
@@ -1664,8 +1504,7 @@ window.KORZINKA_CATALOG = {
       "name": "Огурцы солёные бочковые",
       "size": "500 г",
       "price": 170,
-      "invoice": "Огурцы солёные, 500 г",
-      "photo": ""
+      "invoice": "Огурцы солёные, 500 г"
     },
     {
       "id": "pickle2",
@@ -1674,8 +1513,7 @@ window.KORZINKA_CATALOG = {
       "name": "Томаты солёные",
       "size": "500 г",
       "price": 180,
-      "invoice": "Томаты солёные, 500 г",
-      "photo": ""
+      "invoice": "Томаты солёные, 500 г"
     },
     {
       "id": "pickle3",
@@ -1684,8 +1522,7 @@ window.KORZINKA_CATALOG = {
       "name": "Черемша солёная",
       "size": "200 г",
       "price": 160,
-      "invoice": "Черемша солёная, 200 г",
-      "photo": ""
+      "invoice": "Черемша солёная, 200 г"
     },
     {
       "id": "pickle4",
@@ -1694,8 +1531,7 @@ window.KORZINKA_CATALOG = {
       "name": "Грузди солёные",
       "size": "300 г",
       "price": 450,
-      "invoice": "Грузди солёные, 300 г",
-      "photo": ""
+      "invoice": "Грузди солёные, 300 г"
     },
     {
       "id": "pickle5",
@@ -1704,8 +1540,7 @@ window.KORZINKA_CATALOG = {
       "name": "Ассорти солёных овощей",
       "size": "500 г",
       "price": 220,
-      "invoice": "Ассорти солёных овощей",
-      "photo": ""
+      "invoice": "Ассорти солёных овощей"
     },
     {
       "id": "marin1",
@@ -1714,8 +1549,7 @@ window.KORZINKA_CATALOG = {
       "name": "Огурцы маринованные «Дядя Ваня»",
       "size": "680 г",
       "price": 230,
-      "invoice": "Огурцы «Дядя Ваня»",
-      "photo": ""
+      "invoice": "Огурцы «Дядя Ваня»"
     },
     {
       "id": "marin2",
@@ -1724,8 +1558,7 @@ window.KORZINKA_CATALOG = {
       "name": "Томаты маринованные «Бондюэль»",
       "size": "720 мл",
       "price": 260,
-      "invoice": "Томаты «Бондюэль»",
-      "photo": ""
+      "invoice": "Томаты «Бондюэль»"
     },
     {
       "id": "marin3",
@@ -1734,8 +1567,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шампиньоны маринованные",
       "size": "280 г",
       "price": 190,
-      "invoice": "Шампиньоны маринованные",
-      "photo": ""
+      "invoice": "Шампиньоны маринованные"
     },
     {
       "id": "marin4",
@@ -1744,8 +1576,7 @@ window.KORZINKA_CATALOG = {
       "name": "Опята маринованные",
       "size": "314 мл",
       "price": 220,
-      "invoice": "Опята маринованные",
-      "photo": ""
+      "invoice": "Опята маринованные"
     },
     {
       "id": "marin5",
@@ -1754,8 +1585,7 @@ window.KORZINKA_CATALOG = {
       "name": "Чеснок маринованный",
       "size": "300 г",
       "price": 190,
-      "invoice": "Чеснок маринованный",
-      "photo": ""
+      "invoice": "Чеснок маринованный"
     },
     {
       "id": "froz_veg1",
@@ -1764,8 +1594,7 @@ window.KORZINKA_CATALOG = {
       "name": "Брокколи «4 сезона»",
       "size": "400 г",
       "price": 180,
-      "invoice": "Брокколи «4 сезона»",
-      "photo": ""
+      "invoice": "Брокколи «4 сезона»"
     },
     {
       "id": "froz_veg2",
@@ -1774,8 +1603,7 @@ window.KORZINKA_CATALOG = {
       "name": "Овощная смесь «Мексиканская»",
       "size": "400 г",
       "price": 170,
-      "invoice": "Смесь «Мексиканская»",
-      "photo": ""
+      "invoice": "Смесь «Мексиканская»"
     },
     {
       "id": "froz_veg3",
@@ -1784,8 +1612,7 @@ window.KORZINKA_CATALOG = {
       "name": "Цветная капуста замороженная",
       "size": "400 г",
       "price": 160,
-      "invoice": "Цветная капуста зам.",
-      "photo": ""
+      "invoice": "Цветная капуста зам."
     },
     {
       "id": "froz_veg4",
@@ -1794,8 +1621,7 @@ window.KORZINKA_CATALOG = {
       "name": "Клубника замороженная",
       "size": "300 г",
       "price": 220,
-      "invoice": "Клубника замороженная",
-      "photo": "strawberries"
+      "invoice": "Клубника замороженная"
     },
     {
       "id": "froz_veg5",
@@ -1804,8 +1630,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шампиньоны резаные замороженные",
       "size": "400 г",
       "price": 190,
-      "invoice": "Шампиньоны замороженные",
-      "photo": ""
+      "invoice": "Шампиньоны замороженные"
     },
     {
       "id": "can_veg1",
@@ -1814,8 +1639,7 @@ window.KORZINKA_CATALOG = {
       "name": "Горошек зелёный «Бондюэль»",
       "size": "400 г",
       "price": 150,
-      "invoice": "Горошек «Бондюэль»",
-      "photo": ""
+      "invoice": "Горошек «Бондюэль»"
     },
     {
       "id": "can_veg2",
@@ -1824,8 +1648,7 @@ window.KORZINKA_CATALOG = {
       "name": "Кукуруза сладкая «Бондюэль»",
       "size": "340 г",
       "price": 160,
-      "invoice": "Кукуруза «Бондюэль»",
-      "photo": ""
+      "invoice": "Кукуруза «Бондюэль»"
     },
     {
       "id": "can_veg3",
@@ -1834,8 +1657,7 @@ window.KORZINKA_CATALOG = {
       "name": "Фасоль красная «Хайнц»",
       "size": "400 г",
       "price": 170,
-      "invoice": "Фасоль красная «Хайнц»",
-      "photo": ""
+      "invoice": "Фасоль красная «Хайнц»"
     },
     {
       "id": "can_veg4",
@@ -1844,8 +1666,7 @@ window.KORZINKA_CATALOG = {
       "name": "Ананасы кольцами в сиропе",
       "size": "565 г",
       "price": 230,
-      "invoice": "Ананасы кольцами",
-      "photo": ""
+      "invoice": "Ананасы кольцами"
     },
     {
       "id": "can_veg5",
@@ -1854,8 +1675,7 @@ window.KORZINKA_CATALOG = {
       "name": "Персики половинками в сиропе",
       "size": "820 г",
       "price": 300,
-      "invoice": "Персики в сиропе",
-      "photo": ""
+      "invoice": "Персики в сиропе"
     },
     {
       "id": "groats1",
@@ -1864,8 +1684,7 @@ window.KORZINKA_CATALOG = {
       "name": "Крупа гречневая «Мистраль»",
       "size": "900 г",
       "price": 150,
-      "invoice": "Гречка «Мистраль»",
-      "photo": ""
+      "invoice": "Гречка «Мистраль»"
     },
     {
       "id": "groats2",
@@ -1874,8 +1693,7 @@ window.KORZINKA_CATALOG = {
       "name": "Рис круглозёрный «Националь»",
       "size": "900 г",
       "price": 140,
-      "invoice": "Рис «Националь»",
-      "photo": ""
+      "invoice": "Рис «Националь»"
     },
     {
       "id": "groats3",
@@ -1884,8 +1702,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пшено «Увелка»",
       "size": "800 г",
       "price": 100,
-      "invoice": "Пшено «Увелка»",
-      "photo": ""
+      "invoice": "Пшено «Увелка»"
     },
     {
       "id": "groats4",
@@ -1894,8 +1711,7 @@ window.KORZINKA_CATALOG = {
       "name": "Крупа манная «Мистраль»",
       "size": "800 г",
       "price": 100,
-      "invoice": "Манка «Мистраль»",
-      "photo": ""
+      "invoice": "Манка «Мистраль»"
     },
     {
       "id": "groats5",
@@ -1904,8 +1720,7 @@ window.KORZINKA_CATALOG = {
       "name": "Крупа перловая",
       "size": "800 г",
       "price": 70,
-      "invoice": "Крупа перловая",
-      "photo": ""
+      "invoice": "Крупа перловая"
     },
     {
       "id": "pasta1",
@@ -1914,8 +1729,7 @@ window.KORZINKA_CATALOG = {
       "name": "Макароны «Макфа» спагетти",
       "size": "400 г",
       "price": 85,
-      "invoice": "Макароны «Макфа» спагетти",
-      "photo": ""
+      "invoice": "Макароны «Макфа» спагетти"
     },
     {
       "id": "pasta2",
@@ -1924,8 +1738,7 @@ window.KORZINKA_CATALOG = {
       "name": "Макароны «Барилла» пенне",
       "size": "450 г",
       "price": 160,
-      "invoice": "Макароны «Барилла» пенне",
-      "photo": ""
+      "invoice": "Макароны «Барилла» пенне"
     },
     {
       "id": "pasta3",
@@ -1934,8 +1747,7 @@ window.KORZINKA_CATALOG = {
       "name": "Макароны «Шебекинские» рожки",
       "size": "450 г",
       "price": 80,
-      "invoice": "Макароны «Шебекинские»",
-      "photo": ""
+      "invoice": "Макароны «Шебекинские»"
     },
     {
       "id": "pasta4",
@@ -1944,8 +1756,7 @@ window.KORZINKA_CATALOG = {
       "name": "Макароны «Макфа» перья",
       "size": "400 г",
       "price": 85,
-      "invoice": "Макароны «Макфа» перья",
-      "photo": ""
+      "invoice": "Макароны «Макфа» перья"
     },
     {
       "id": "pasta5",
@@ -1954,8 +1765,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вермишель «Паутинка»",
       "size": "400 г",
       "price": 65,
-      "invoice": "Вермишель «Паутинка»",
-      "photo": ""
+      "invoice": "Вермишель «Паутинка»"
     },
     {
       "id": "sugar1",
@@ -1964,8 +1774,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сахар-песок белый",
       "size": "1 кг",
       "price": 75,
-      "invoice": "Сахар-песок, 1 кг",
-      "photo": ""
+      "invoice": "Сахар-песок, 1 кг"
     },
     {
       "id": "sugar2",
@@ -1974,8 +1783,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сахар «Русский сахар» прессованный",
       "size": "500 г",
       "price": 90,
-      "invoice": "Сахар «Русский сахар»",
-      "photo": ""
+      "invoice": "Сахар «Русский сахар»"
     },
     {
       "id": "sugar3",
@@ -1984,8 +1792,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сахар «Чайкофский» кусковой",
       "size": "1 кг",
       "price": 150,
-      "invoice": "Сахар «Чайкофский»",
-      "photo": ""
+      "invoice": "Сахар «Чайкофский»"
     },
     {
       "id": "sugar4",
@@ -1994,8 +1801,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сахар тростниковый «Мистраль»",
       "size": "900 г",
       "price": 240,
-      "invoice": "Сахар тростниковый",
-      "photo": ""
+      "invoice": "Сахар тростниковый"
     },
     {
       "id": "sugar5",
@@ -2004,8 +1810,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сахарная пудра",
       "size": "250 г",
       "price": 80,
-      "invoice": "Сахарная пудра",
-      "photo": ""
+      "invoice": "Сахарная пудра"
     },
     {
       "id": "salt1",
@@ -2014,8 +1819,7 @@ window.KORZINKA_CATALOG = {
       "name": "Соль поваренная пищевая",
       "size": "1 кг",
       "price": 30,
-      "invoice": "Соль поваренная, 1 кг",
-      "photo": ""
+      "invoice": "Соль поваренная, 1 кг"
     },
     {
       "id": "salt2",
@@ -2024,8 +1828,7 @@ window.KORZINKA_CATALOG = {
       "name": "Соль «Экстра»",
       "size": "1 кг",
       "price": 45,
-      "invoice": "Соль «Экстра», 1 кг",
-      "photo": ""
+      "invoice": "Соль «Экстра», 1 кг"
     },
     {
       "id": "salt3",
@@ -2034,8 +1837,7 @@ window.KORZINKA_CATALOG = {
       "name": "Соль йодированная",
       "size": "1 кг",
       "price": 40,
-      "invoice": "Соль йодированная, 1 кг",
-      "photo": ""
+      "invoice": "Соль йодированная, 1 кг"
     },
     {
       "id": "salt4",
@@ -2044,8 +1846,7 @@ window.KORZINKA_CATALOG = {
       "name": "Соль морская мелкая",
       "size": "500 г",
       "price": 90,
-      "invoice": "Соль морская, 500 г",
-      "photo": ""
+      "invoice": "Соль морская, 500 г"
     },
     {
       "id": "salt5",
@@ -2054,8 +1855,7 @@ window.KORZINKA_CATALOG = {
       "name": "Соль розовая гималайская",
       "size": "250 г",
       "price": 150,
-      "invoice": "Соль гималайская, 250 г",
-      "photo": ""
+      "invoice": "Соль гималайская, 250 г"
     },
     {
       "id": "oil1",
@@ -2064,8 +1864,7 @@ window.KORZINKA_CATALOG = {
       "name": "Масло подсолнечное «Олейна»",
       "size": "1 л",
       "price": 150,
-      "invoice": "Масло «Олейна», 1 л",
-      "photo": ""
+      "invoice": "Масло «Олейна», 1 л"
     },
     {
       "id": "oil2",
@@ -2074,8 +1873,7 @@ window.KORZINKA_CATALOG = {
       "name": "Масло подсолнечное «Слобода»",
       "size": "1 л",
       "price": 160,
-      "invoice": "Масло «Слобода», 1 л",
-      "photo": ""
+      "invoice": "Масло «Слобода», 1 л"
     },
     {
       "id": "oil3",
@@ -2084,8 +1882,7 @@ window.KORZINKA_CATALOG = {
       "name": "Масло подсолнечное нерафинированное",
       "size": "1 л",
       "price": 180,
-      "invoice": "Масло нерафинированное, 1 л",
-      "photo": ""
+      "invoice": "Масло нерафинированное, 1 л"
     },
     {
       "id": "oil4",
@@ -2094,8 +1891,7 @@ window.KORZINKA_CATALOG = {
       "name": "Масло оливковое «Филиппо Берио» Extra Virgin",
       "size": "500 мл",
       "price": 950,
-      "invoice": "Масло оливковое «Филиппо Берио»",
-      "photo": ""
+      "invoice": "Масло оливковое «Филиппо Берио»"
     },
     {
       "id": "oil5",
@@ -2104,8 +1900,7 @@ window.KORZINKA_CATALOG = {
       "name": "Масло льняное",
       "size": "250 мл",
       "price": 220,
-      "invoice": "Масло льняное, 250 мл",
-      "photo": ""
+      "invoice": "Масло льняное, 250 мл"
     },
     {
       "id": "tea1",
@@ -2114,8 +1909,7 @@ window.KORZINKA_CATALOG = {
       "name": "Чай «Гринфилд» Golden Ceylon, 25 пакетиков",
       "size": "",
       "price": 150,
-      "invoice": "Чай «Гринфилд» Golden Ceylon",
-      "photo": ""
+      "invoice": "Чай «Гринфилд» Golden Ceylon"
     },
     {
       "id": "tea2",
@@ -2124,8 +1918,7 @@ window.KORZINKA_CATALOG = {
       "name": "Чай «Тесс» Pleasure, 25 пакетиков",
       "size": "",
       "price": 130,
-      "invoice": "Чай «Тесс» Pleasure",
-      "photo": ""
+      "invoice": "Чай «Тесс» Pleasure"
     },
     {
       "id": "tea3",
@@ -2134,8 +1927,7 @@ window.KORZINKA_CATALOG = {
       "name": "Чай «Ахмад» English Breakfast, 25 пакетиков",
       "size": "",
       "price": 160,
-      "invoice": "Чай «Ахмад» English Breakfast",
-      "photo": ""
+      "invoice": "Чай «Ахмад» English Breakfast"
     },
     {
       "id": "tea4",
@@ -2144,8 +1936,7 @@ window.KORZINKA_CATALOG = {
       "name": "Чай «Принцесса Нури» высокогорный, 25 пакетиков",
       "size": "",
       "price": 80,
-      "invoice": "Чай «Принцесса Нури»",
-      "photo": ""
+      "invoice": "Чай «Принцесса Нури»"
     },
     {
       "id": "tea5",
@@ -2154,8 +1945,7 @@ window.KORZINKA_CATALOG = {
       "name": "Чай «Гринфилд» Flying Dragon зелёный",
       "size": "100 г",
       "price": 250,
-      "invoice": "Чай «Гринфилд» зелёный",
-      "photo": ""
+      "invoice": "Чай «Гринфилд» зелёный"
     },
     {
       "id": "coffee1",
@@ -2164,8 +1954,7 @@ window.KORZINKA_CATALOG = {
       "name": "Кофе «Нескафе Голд» растворимый",
       "size": "95 г",
       "price": 500,
-      "invoice": "Кофе «Нескафе Голд»",
-      "photo": ""
+      "invoice": "Кофе «Нескафе Голд»"
     },
     {
       "id": "coffee2",
@@ -2174,8 +1963,7 @@ window.KORZINKA_CATALOG = {
       "name": "Кофе «Якобс Монарх» растворимый",
       "size": "95 г",
       "price": 480,
-      "invoice": "Кофе «Якобс Монарх»",
-      "photo": ""
+      "invoice": "Кофе «Якобс Монарх»"
     },
     {
       "id": "coffee3",
@@ -2184,8 +1972,7 @@ window.KORZINKA_CATALOG = {
       "name": "Кофе «Жокей» по-восточному молотый",
       "size": "250 г",
       "price": 330,
-      "invoice": "Кофе «Жокей» молотый",
-      "photo": ""
+      "invoice": "Кофе «Жокей» молотый"
     },
     {
       "id": "coffee4",
@@ -2194,8 +1981,7 @@ window.KORZINKA_CATALOG = {
       "name": "Кофе «Паулиг Арабика» в зёрнах",
       "size": "250 г",
       "price": 650,
-      "invoice": "Кофе «Паулиг Арабика»",
-      "photo": ""
+      "invoice": "Кофе «Паулиг Арабика»"
     },
     {
       "id": "coffee5",
@@ -2204,8 +1990,7 @@ window.KORZINKA_CATALOG = {
       "name": "Кофе «Жардин» Colombia Medellin молотый",
       "size": "250 г",
       "price": 500,
-      "invoice": "Кофе «Жардин» молотый",
-      "photo": ""
+      "invoice": "Кофе «Жардин» молотый"
     },
     {
       "id": "spice1",
@@ -2214,8 +1999,7 @@ window.KORZINKA_CATALOG = {
       "name": "Перец чёрный молотый «Котани»",
       "size": "20 г",
       "price": 90,
-      "invoice": "Перец чёрный «Котани»",
-      "photo": ""
+      "invoice": "Перец чёрный «Котани»"
     },
     {
       "id": "spice2",
@@ -2224,8 +2008,7 @@ window.KORZINKA_CATALOG = {
       "name": "Паприка сладкая молотая",
       "size": "20 г",
       "price": 65,
-      "invoice": "Паприка сладкая молотая",
-      "photo": ""
+      "invoice": "Паприка сладкая молотая"
     },
     {
       "id": "spice3",
@@ -2234,8 +2017,7 @@ window.KORZINKA_CATALOG = {
       "name": "Корица молотая",
       "size": "15 г",
       "price": 55,
-      "invoice": "Корица молотая",
-      "photo": ""
+      "invoice": "Корица молотая"
     },
     {
       "id": "spice4",
@@ -2244,8 +2026,7 @@ window.KORZINKA_CATALOG = {
       "name": "Лавровый лист",
       "size": "10 г",
       "price": 40,
-      "invoice": "Лавровый лист",
-      "photo": ""
+      "invoice": "Лавровый лист"
     },
     {
       "id": "spice5",
@@ -2254,8 +2035,7 @@ window.KORZINKA_CATALOG = {
       "name": "Куркума молотая",
       "size": "20 г",
       "price": 60,
-      "invoice": "Куркума молотая",
-      "photo": ""
+      "invoice": "Куркума молотая"
     },
     {
       "id": "conc1",
@@ -2264,8 +2044,7 @@ window.KORZINKA_CATALOG = {
       "name": "Лапша «Доширак» со вкусом говядины",
       "size": "90 г",
       "price": 80,
-      "invoice": "Лапша «Доширак» говядина",
-      "photo": ""
+      "invoice": "Лапша «Доширак» говядина"
     },
     {
       "id": "conc2",
@@ -2274,8 +2053,7 @@ window.KORZINKA_CATALOG = {
       "name": "Лапша «Роллтон» со вкусом курицы",
       "size": "60 г",
       "price": 30,
-      "invoice": "Лапша «Роллтон» курица",
-      "photo": ""
+      "invoice": "Лапша «Роллтон» курица"
     },
     {
       "id": "conc3",
@@ -2284,8 +2062,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пюре картофельное «Роллтон» с сухариками",
       "size": "40 г",
       "price": 60,
-      "invoice": "Пюре «Роллтон»",
-      "photo": ""
+      "invoice": "Пюре «Роллтон»"
     },
     {
       "id": "conc4",
@@ -2294,8 +2071,7 @@ window.KORZINKA_CATALOG = {
       "name": "Бульонные кубики «Магги» куриные",
       "size": "80 г",
       "price": 75,
-      "invoice": "Кубики «Магги» куриные",
-      "photo": ""
+      "invoice": "Кубики «Магги» куриные"
     },
     {
       "id": "conc5",
@@ -2304,8 +2080,7 @@ window.KORZINKA_CATALOG = {
       "name": "Суп «Харчо» быстрого приготовления",
       "size": "70 г",
       "price": 70,
-      "invoice": "Суп «Харчо» б/п",
-      "photo": ""
+      "invoice": "Суп «Харчо» б/п"
     },
     {
       "id": "choc1",
@@ -2314,8 +2089,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шоколад «Алёнка» молочный",
       "size": "90 г",
       "price": 140,
-      "invoice": "Шоколад «Алёнка»",
-      "photo": ""
+      "invoice": "Шоколад «Алёнка»"
     },
     {
       "id": "choc2",
@@ -2324,8 +2098,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шоколад «Россия — щедрая душа!» молочный",
       "size": "82 г",
       "price": 120,
-      "invoice": "Шоколад «Россия» молочный",
-      "photo": ""
+      "invoice": "Шоколад «Россия» молочный"
     },
     {
       "id": "choc3",
@@ -2334,8 +2107,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шоколад «Бабаевский» элитный 75%",
       "size": "100 г",
       "price": 190,
-      "invoice": "Шоколад «Бабаевский» 75%",
-      "photo": ""
+      "invoice": "Шоколад «Бабаевский» 75%"
     },
     {
       "id": "choc4",
@@ -2344,8 +2116,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шоколад «Риттер Спорт» с цельным фундуком",
       "size": "100 г",
       "price": 230,
-      "invoice": "Шоколад «Риттер Спорт» фундук",
-      "photo": ""
+      "invoice": "Шоколад «Риттер Спорт» фундук"
     },
     {
       "id": "choc5",
@@ -2354,8 +2125,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шоколад «Милка» молочный",
       "size": "80 г",
       "price": 170,
-      "invoice": "Шоколад «Милка» молочный",
-      "photo": ""
+      "invoice": "Шоколад «Милка» молочный"
     },
     {
       "id": "candy1",
@@ -2364,8 +2134,7 @@ window.KORZINKA_CATALOG = {
       "name": "Конфеты «Коровка»",
       "size": "250 г",
       "price": 160,
-      "invoice": "Конфеты «Коровка»",
-      "photo": ""
+      "invoice": "Конфеты «Коровка»"
     },
     {
       "id": "candy2",
@@ -2374,8 +2143,7 @@ window.KORZINKA_CATALOG = {
       "name": "Конфеты «Мишка косолапый»",
       "size": "200 г",
       "price": 280,
-      "invoice": "Конфеты «Мишка косолапый»",
-      "photo": ""
+      "invoice": "Конфеты «Мишка косолапый»"
     },
     {
       "id": "candy3",
@@ -2384,8 +2152,7 @@ window.KORZINKA_CATALOG = {
       "name": "Конфеты «Красная Шапочка»",
       "size": "250 г",
       "price": 240,
-      "invoice": "Конфеты «Красная Шапочка»",
-      "photo": ""
+      "invoice": "Конфеты «Красная Шапочка»"
     },
     {
       "id": "candy4",
@@ -2394,8 +2161,7 @@ window.KORZINKA_CATALOG = {
       "name": "Конфеты «Рафаэлло»",
       "size": "150 г",
       "price": 450,
-      "invoice": "Конфеты «Рафаэлло»",
-      "photo": ""
+      "invoice": "Конфеты «Рафаэлло»"
     },
     {
       "id": "candy5",
@@ -2404,8 +2170,7 @@ window.KORZINKA_CATALOG = {
       "name": "Конфеты «Птичье молоко»",
       "size": "200 г",
       "price": 240,
-      "invoice": "Конфеты «Птичье молоко»",
-      "photo": ""
+      "invoice": "Конфеты «Птичье молоко»"
     },
     {
       "id": "cookie_c1",
@@ -2414,8 +2179,7 @@ window.KORZINKA_CATALOG = {
       "name": "Печенье «Юбилейное» с шоколадной глазурью",
       "size": "116 г",
       "price": 85,
-      "invoice": "Печенье «Юбилейное» с глазурью",
-      "photo": ""
+      "invoice": "Печенье «Юбилейное» с глазурью"
     },
     {
       "id": "cookie_c2",
@@ -2424,8 +2188,7 @@ window.KORZINKA_CATALOG = {
       "name": "Печенье «Любятово» шоколадное",
       "size": "228 г",
       "price": 130,
-      "invoice": "Печенье «Любятово» шоколадное",
-      "photo": ""
+      "invoice": "Печенье «Любятово» шоколадное"
     },
     {
       "id": "cookie_c3",
@@ -2434,8 +2197,7 @@ window.KORZINKA_CATALOG = {
       "name": "Печенье «Орео» с какао и кремом",
       "size": "95 г",
       "price": 110,
-      "invoice": "Печенье «Орео» с какао",
-      "photo": ""
+      "invoice": "Печенье «Орео» с какао"
     },
     {
       "id": "cookie_c4",
@@ -2444,8 +2206,7 @@ window.KORZINKA_CATALOG = {
       "name": "Печенье «Яшкино» сдобное с шоколадными каплями",
       "size": "137 г",
       "price": 90,
-      "invoice": "Печенье «Яшкино» с шок. каплями",
-      "photo": ""
+      "invoice": "Печенье «Яшкино» с шок. каплями"
     },
     {
       "id": "cookie_c5",
@@ -2454,8 +2215,7 @@ window.KORZINKA_CATALOG = {
       "name": "Печенье курабье",
       "size": "300 г",
       "price": 180,
-      "invoice": "Печенье курабье",
-      "photo": ""
+      "invoice": "Печенье курабье"
     },
     {
       "id": "waffle1",
@@ -2464,8 +2224,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вафли «Яшкино» шоколадные",
       "size": "200 г",
       "price": 90,
-      "invoice": "Вафли «Яшкино» шоколадные",
-      "photo": ""
+      "invoice": "Вафли «Яшкино» шоколадные"
     },
     {
       "id": "waffle2",
@@ -2474,8 +2233,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вафли «Коломенское» сливочные",
       "size": "200 г",
       "price": 110,
-      "invoice": "Вафли «Коломенское» сливочные",
-      "photo": ""
+      "invoice": "Вафли «Коломенское» сливочные"
     },
     {
       "id": "waffle3",
@@ -2484,8 +2242,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вафли «Коровка» топлёное молоко",
       "size": "150 г",
       "price": 85,
-      "invoice": "Вафли «Коровка»",
-      "photo": ""
+      "invoice": "Вафли «Коровка»"
     },
     {
       "id": "waffle4",
@@ -2494,8 +2251,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вафли «Хлебный Спас» с варёной сгущёнкой",
       "size": "200 г",
       "price": 130,
-      "invoice": "Вафли «Хлебный Спас»",
-      "photo": ""
+      "invoice": "Вафли «Хлебный Спас»"
     },
     {
       "id": "waffle5",
@@ -2504,8 +2260,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вафли венские с клубничной начинкой",
       "size": "150 г",
       "price": 100,
-      "invoice": "Вафли венские с клубникой",
-      "photo": ""
+      "invoice": "Вафли венские с клубникой"
     },
     {
       "id": "cake_c1",
@@ -2514,8 +2269,7 @@ window.KORZINKA_CATALOG = {
       "name": "Торт «Киевский»",
       "size": "500 г",
       "price": 800,
-      "invoice": "Торт «Киевский»",
-      "photo": ""
+      "invoice": "Торт «Киевский»"
     },
     {
       "id": "cake_c2",
@@ -2524,8 +2278,7 @@ window.KORZINKA_CATALOG = {
       "name": "Торт «Три шоколада»",
       "size": "600 г",
       "price": 850,
-      "invoice": "Торт «Три шоколада»",
-      "photo": ""
+      "invoice": "Торт «Три шоколада»"
     },
     {
       "id": "cake_c3",
@@ -2534,8 +2287,7 @@ window.KORZINKA_CATALOG = {
       "name": "Торт «Панчо»",
       "size": "500 г",
       "price": 650,
-      "invoice": "Торт «Панчо»",
-      "photo": ""
+      "invoice": "Торт «Панчо»"
     },
     {
       "id": "cake_c4",
@@ -2544,8 +2296,7 @@ window.KORZINKA_CATALOG = {
       "name": "Торт «Ленинградский»",
       "size": "500 г",
       "price": 650,
-      "invoice": "Торт «Ленинградский»",
-      "photo": ""
+      "invoice": "Торт «Ленинградский»"
     },
     {
       "id": "cake_c5",
@@ -2554,8 +2305,7 @@ window.KORZINKA_CATALOG = {
       "name": "Торт бисквитный клубничный",
       "size": "500 г",
       "price": 550,
-      "invoice": "Торт бисквитный клубничный",
-      "photo": ""
+      "invoice": "Торт бисквитный клубничный"
     },
     {
       "id": "water1",
@@ -2564,8 +2314,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вода «Боржоми» газированная",
       "size": "500 мл",
       "price": 130,
-      "invoice": "Вода «Боржоми», 500 мл",
-      "photo": ""
+      "invoice": "Вода «Боржоми», 500 мл"
     },
     {
       "id": "water2",
@@ -2574,8 +2323,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вода «Ессентуки № 4»",
       "size": "1,5 л",
       "price": 110,
-      "invoice": "Вода «Ессентуки № 4», 1,5 л",
-      "photo": ""
+      "invoice": "Вода «Ессентуки № 4», 1,5 л"
     },
     {
       "id": "water3",
@@ -2584,8 +2332,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вода «Нарзан» газированная",
       "size": "1,5 л",
       "price": 120,
-      "invoice": "Вода «Нарзан», 1,5 л",
-      "photo": ""
+      "invoice": "Вода «Нарзан», 1,5 л"
     },
     {
       "id": "water4",
@@ -2594,8 +2341,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вода «Рычал-Су» газированная",
       "size": "1 л",
       "price": 120,
-      "invoice": "Вода «Рычал-Су», 1 л",
-      "photo": ""
+      "invoice": "Вода «Рычал-Су», 1 л"
     },
     {
       "id": "water5",
@@ -2604,8 +2350,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вода «Новотерская целебная» газированная",
       "size": "1,5 л",
       "price": 100,
-      "invoice": "Вода «Новотерская», 1,5 л",
-      "photo": ""
+      "invoice": "Вода «Новотерская», 1,5 л"
     },
     {
       "id": "juice1",
@@ -2614,8 +2359,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сок «Добрый» яблочный",
       "size": "1 л",
       "price": 140,
-      "invoice": "Сок «Добрый» яблочный, 1 л",
-      "photo": ""
+      "invoice": "Сок «Добрый» яблочный, 1 л"
     },
     {
       "id": "juice2",
@@ -2624,8 +2368,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сок «Рич» апельсиновый",
       "size": "1 л",
       "price": 230,
-      "invoice": "Сок «Рич» апельсиновый, 1 л",
-      "photo": ""
+      "invoice": "Сок «Рич» апельсиновый, 1 л"
     },
     {
       "id": "juice3",
@@ -2634,8 +2377,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сок J7 яблочный",
       "size": "970 мл",
       "price": 190,
-      "invoice": "Сок J7 яблочный, 970 мл",
-      "photo": ""
+      "invoice": "Сок J7 яблочный, 970 мл"
     },
     {
       "id": "juice4",
@@ -2644,8 +2386,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сок «Сады Придонья» яблочный прямого отжима",
       "size": "1 л",
       "price": 150,
-      "invoice": "Сок «Сады Придонья», 1 л",
-      "photo": ""
+      "invoice": "Сок «Сады Придонья», 1 л"
     },
     {
       "id": "juice5",
@@ -2654,8 +2395,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сок «Я» томатный с мякотью",
       "size": "970 мл",
       "price": 220,
-      "invoice": "Сок «Я» томатный, 970 мл",
-      "photo": ""
+      "invoice": "Сок «Я» томатный, 970 мл"
     },
     {
       "id": "soda1",
@@ -2664,8 +2404,7 @@ window.KORZINKA_CATALOG = {
       "name": "Напиток «Черноголовка Кола»",
       "size": "1,5 л",
       "price": 150,
-      "invoice": "«Черноголовка Кола», 1,5 л",
-      "photo": ""
+      "invoice": "«Черноголовка Кола», 1,5 л"
     },
     {
       "id": "soda2",
@@ -2674,8 +2413,7 @@ window.KORZINKA_CATALOG = {
       "name": "Напиток «Добрый Кола»",
       "size": "1,5 л",
       "price": 160,
-      "invoice": "«Добрый Кола», 1,5 л",
-      "photo": ""
+      "invoice": "«Добрый Кола», 1,5 л"
     },
     {
       "id": "soda3",
@@ -2684,8 +2422,7 @@ window.KORZINKA_CATALOG = {
       "name": "Напиток «Черноголовка Тархун»",
       "size": "1 л",
       "price": 110,
-      "invoice": "«Черноголовка Тархун», 1 л",
-      "photo": ""
+      "invoice": "«Черноголовка Тархун», 1 л"
     },
     {
       "id": "soda4",
@@ -2694,8 +2431,7 @@ window.KORZINKA_CATALOG = {
       "name": "Напиток «Черноголовка Байкал»",
       "size": "1 л",
       "price": 110,
-      "invoice": "«Черноголовка Байкал», 1 л",
-      "photo": ""
+      "invoice": "«Черноголовка Байкал», 1 л"
     },
     {
       "id": "soda5",
@@ -2704,8 +2440,7 @@ window.KORZINKA_CATALOG = {
       "name": "Напиток «Эвервесс» лимон-лайм",
       "size": "1 л",
       "price": 120,
-      "invoice": "«Эвервесс» лимон-лайм, 1 л",
-      "photo": ""
+      "invoice": "«Эвервесс» лимон-лайм, 1 л"
     },
     {
       "id": "energy1",
@@ -2714,8 +2449,7 @@ window.KORZINKA_CATALOG = {
       "name": "Напиток «Адреналин Раш»",
       "size": "449 мл",
       "price": 150,
-      "invoice": "«Адреналин Раш», 449 мл",
-      "photo": ""
+      "invoice": "«Адреналин Раш», 449 мл"
     },
     {
       "id": "energy2",
@@ -2724,8 +2458,7 @@ window.KORZINKA_CATALOG = {
       "name": "Напиток «Берн» оригинальный",
       "size": "449 мл",
       "price": 140,
-      "invoice": "«Берн» оригинальный, 449 мл",
-      "photo": ""
+      "invoice": "«Берн» оригинальный, 449 мл"
     },
     {
       "id": "energy3",
@@ -2734,8 +2467,7 @@ window.KORZINKA_CATALOG = {
       "name": "Напиток «Ред Булл»",
       "size": "250 мл",
       "price": 160,
-      "invoice": "«Ред Булл», 250 мл",
-      "photo": ""
+      "invoice": "«Ред Булл», 250 мл"
     },
     {
       "id": "energy4",
@@ -2744,8 +2476,7 @@ window.KORZINKA_CATALOG = {
       "name": "Напиток «Флэш Ап» оригинальный",
       "size": "450 мл",
       "price": 85,
-      "invoice": "«Флэш Ап», 450 мл",
-      "photo": ""
+      "invoice": "«Флэш Ап», 450 мл"
     },
     {
       "id": "energy5",
@@ -2754,8 +2485,7 @@ window.KORZINKA_CATALOG = {
       "name": "Напиток «Торнадо Энерджи»",
       "size": "450 мл",
       "price": 90,
-      "invoice": "«Торнадо Энерджи», 450 мл",
-      "photo": ""
+      "invoice": "«Торнадо Энерджи», 450 мл"
     },
     {
       "id": "wine1",
@@ -2764,8 +2494,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вино «Фанагория» каберне сухое красное",
       "size": "750 мл",
       "price": 550,
-      "invoice": "Вино «Фанагория» каберне",
-      "photo": ""
+      "invoice": "Вино «Фанагория» каберне"
     },
     {
       "id": "wine2",
@@ -2774,8 +2503,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вино «Шато Тамань» шардоне сухое белое",
       "size": "750 мл",
       "price": 550,
-      "invoice": "Вино «Шато Тамань» шардоне",
-      "photo": ""
+      "invoice": "Вино «Шато Тамань» шардоне"
     },
     {
       "id": "wine3",
@@ -2784,8 +2512,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вино «Мысхако» мерло сухое красное",
       "size": "750 мл",
       "price": 800,
-      "invoice": "Вино «Мысхако» мерло",
-      "photo": ""
+      "invoice": "Вино «Мысхако» мерло"
     },
     {
       "id": "wine4",
@@ -2794,8 +2521,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вино «Инкерман» бастардо полусладкое красное",
       "size": "750 мл",
       "price": 650,
-      "invoice": "Вино «Инкерман» бастардо",
-      "photo": ""
+      "invoice": "Вино «Инкерман» бастардо"
     },
     {
       "id": "wine5",
@@ -2804,8 +2530,7 @@ window.KORZINKA_CATALOG = {
       "name": "Вино «Абрау-Дюрсо» игристое брют белое",
       "size": "750 мл",
       "price": 750,
-      "invoice": "Игристое «Абрау-Дюрсо» брют",
-      "photo": ""
+      "invoice": "Игристое «Абрау-Дюрсо» брют"
     },
     {
       "id": "beer1",
@@ -2814,8 +2539,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пиво «Балтика № 7»",
       "size": "450 мл",
       "price": 90,
-      "invoice": "Пиво «Балтика № 7»",
-      "photo": ""
+      "invoice": "Пиво «Балтика № 7»"
     },
     {
       "id": "beer2",
@@ -2824,8 +2548,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пиво «Жигули Барное»",
       "size": "450 мл",
       "price": 100,
-      "invoice": "Пиво «Жигули Барное»",
-      "photo": ""
+      "invoice": "Пиво «Жигули Барное»"
     },
     {
       "id": "beer3",
@@ -2834,8 +2557,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пиво «Старый Мельник из бочонка» мягкое",
       "size": "450 мл",
       "price": 90,
-      "invoice": "Пиво «Старый Мельник»",
-      "photo": ""
+      "invoice": "Пиво «Старый Мельник»"
     },
     {
       "id": "beer4",
@@ -2844,8 +2566,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пиво «Хамовники Пильзенское»",
       "size": "450 мл",
       "price": 110,
-      "invoice": "Пиво «Хамовники»",
-      "photo": ""
+      "invoice": "Пиво «Хамовники»"
     },
     {
       "id": "beer5",
@@ -2854,8 +2575,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пиво «Бад»",
       "size": "450 мл",
       "price": 110,
-      "invoice": "Пиво «Бад»",
-      "photo": ""
+      "invoice": "Пиво «Бад»"
     },
     {
       "id": "spirits1",
@@ -2864,8 +2584,7 @@ window.KORZINKA_CATALOG = {
       "name": "Водка «Беленькая»",
       "size": "500 мл",
       "price": 450,
-      "invoice": "Водка «Беленькая», 500 мл",
-      "photo": ""
+      "invoice": "Водка «Беленькая», 500 мл"
     },
     {
       "id": "spirits2",
@@ -2874,8 +2593,7 @@ window.KORZINKA_CATALOG = {
       "name": "Водка «Русский Стандарт»",
       "size": "500 мл",
       "price": 700,
-      "invoice": "Водка «Русский Стандарт»",
-      "photo": ""
+      "invoice": "Водка «Русский Стандарт»"
     },
     {
       "id": "spirits3",
@@ -2884,8 +2602,7 @@ window.KORZINKA_CATALOG = {
       "name": "Коньяк «Старейшина» 5 лет",
       "size": "500 мл",
       "price": 950,
-      "invoice": "Коньяк «Старейшина» 5 лет",
-      "photo": ""
+      "invoice": "Коньяк «Старейшина» 5 лет"
     },
     {
       "id": "spirits4",
@@ -2894,8 +2611,7 @@ window.KORZINKA_CATALOG = {
       "name": "Виски «Уильям Лоусонс»",
       "size": "700 мл",
       "price": 1700,
-      "invoice": "Виски «Уильям Лоусонс»",
-      "photo": ""
+      "invoice": "Виски «Уильям Лоусонс»"
     },
     {
       "id": "spirits5",
@@ -2904,8 +2620,7 @@ window.KORZINKA_CATALOG = {
       "name": "Джин «Барристер» Dry",
       "size": "500 мл",
       "price": 800,
-      "invoice": "Джин «Барристер» Dry",
-      "photo": ""
+      "invoice": "Джин «Барристер» Dry"
     },
     {
       "id": "salad1",
@@ -2914,8 +2629,7 @@ window.KORZINKA_CATALOG = {
       "name": "Салат «Оливье» с колбасой",
       "size": "200 г",
       "price": 140,
-      "invoice": "Салат «Оливье», 200 г",
-      "photo": ""
+      "invoice": "Салат «Оливье», 200 г"
     },
     {
       "id": "salad2",
@@ -2924,8 +2638,7 @@ window.KORZINKA_CATALOG = {
       "name": "Салат «Сельдь под шубой»",
       "size": "200 г",
       "price": 160,
-      "invoice": "Салат «Сельдь под шубой»",
-      "photo": ""
+      "invoice": "Салат «Сельдь под шубой»"
     },
     {
       "id": "salad3",
@@ -2934,8 +2647,7 @@ window.KORZINKA_CATALOG = {
       "name": "Салат «Винегрет»",
       "size": "200 г",
       "price": 100,
-      "invoice": "Салат «Винегрет», 200 г",
-      "photo": ""
+      "invoice": "Салат «Винегрет», 200 г"
     },
     {
       "id": "salad4",
@@ -2944,8 +2656,7 @@ window.KORZINKA_CATALOG = {
       "name": "Салат «Цезарь» с курицей",
       "size": "200 г",
       "price": 230,
-      "invoice": "Салат «Цезарь» с курицей",
-      "photo": ""
+      "invoice": "Салат «Цезарь» с курицей"
     },
     {
       "id": "salad5",
@@ -2954,8 +2665,7 @@ window.KORZINKA_CATALOG = {
       "name": "Салат из крабовых палочек с кукурузой",
       "size": "200 г",
       "price": 140,
-      "invoice": "Крабовый салат, 200 г",
-      "photo": ""
+      "invoice": "Крабовый салат, 200 г"
     },
     {
       "id": "dish1",
@@ -2964,8 +2674,7 @@ window.KORZINKA_CATALOG = {
       "name": "Плов с курицей",
       "size": "300 г",
       "price": 220,
-      "invoice": "Плов с курицей, 300 г",
-      "photo": ""
+      "invoice": "Плов с курицей, 300 г"
     },
     {
       "id": "dish2",
@@ -2974,8 +2683,7 @@ window.KORZINKA_CATALOG = {
       "name": "Гречка с котлетой",
       "size": "300 г",
       "price": 240,
-      "invoice": "Гречка с котлетой, 300 г",
-      "photo": ""
+      "invoice": "Гречка с котлетой, 300 г"
     },
     {
       "id": "dish3",
@@ -2984,8 +2692,7 @@ window.KORZINKA_CATALOG = {
       "name": "Картофельное пюре с куриной отбивной",
       "size": "300 г",
       "price": 260,
-      "invoice": "Пюре с отбивной, 300 г",
-      "photo": ""
+      "invoice": "Пюре с отбивной, 300 г"
     },
     {
       "id": "dish4",
@@ -2994,8 +2701,7 @@ window.KORZINKA_CATALOG = {
       "name": "Паста карбонара",
       "size": "250 г",
       "price": 280,
-      "invoice": "Паста карбонара, 250 г",
-      "photo": ""
+      "invoice": "Паста карбонара, 250 г"
     },
     {
       "id": "dish5",
@@ -3004,8 +2710,7 @@ window.KORZINKA_CATALOG = {
       "name": "Голубцы с мясом и рисом",
       "size": "300 г",
       "price": 250,
-      "invoice": "Голубцы с мясом, 300 г",
-      "photo": ""
+      "invoice": "Голубцы с мясом, 300 г"
     },
     {
       "id": "dessert1",
@@ -3014,8 +2719,7 @@ window.KORZINKA_CATALOG = {
       "name": "Чизкейк «Нью-Йорк»",
       "size": "120 г",
       "price": 180,
-      "invoice": "Чизкейк «Нью-Йорк»",
-      "photo": ""
+      "invoice": "Чизкейк «Нью-Йорк»"
     },
     {
       "id": "dessert2",
@@ -3024,8 +2728,7 @@ window.KORZINKA_CATALOG = {
       "name": "Тирамису",
       "size": "120 г",
       "price": 200,
-      "invoice": "Тирамису, 120 г",
-      "photo": ""
+      "invoice": "Тирамису, 120 г"
     },
     {
       "id": "dessert3",
@@ -3034,8 +2737,7 @@ window.KORZINKA_CATALOG = {
       "name": "Панна-котта с ягодным соусом",
       "size": "150 г",
       "price": 170,
-      "invoice": "Панна-котта, 150 г",
-      "photo": ""
+      "invoice": "Панна-котта, 150 г"
     },
     {
       "id": "dessert4",
@@ -3044,8 +2746,7 @@ window.KORZINKA_CATALOG = {
       "name": "Желе фруктовое",
       "size": "150 г",
       "price": 80,
-      "invoice": "Желе фруктовое, 150 г",
-      "photo": ""
+      "invoice": "Желе фруктовое, 150 г"
     },
     {
       "id": "dessert5",
@@ -3054,8 +2755,7 @@ window.KORZINKA_CATALOG = {
       "name": "Мусс шоколадный",
       "size": "120 г",
       "price": 150,
-      "invoice": "Мусс шоколадный, 120 г",
-      "photo": ""
+      "invoice": "Мусс шоколадный, 120 г"
     },
     {
       "id": "dumpling1",
@@ -3064,8 +2764,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пельмени «Сибирская коллекция» классические",
       "size": "700 г",
       "price": 650,
-      "invoice": "Пельмени «Сибирская коллекция»",
-      "photo": ""
+      "invoice": "Пельмени «Сибирская коллекция»"
     },
     {
       "id": "dumpling2",
@@ -3074,8 +2773,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пельмени «Цезарь» классические",
       "size": "800 г",
       "price": 550,
-      "invoice": "Пельмени «Цезарь»",
-      "photo": ""
+      "invoice": "Пельмени «Цезарь»"
     },
     {
       "id": "dumpling3",
@@ -3084,8 +2782,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пельмени «Мираторг» домашние",
       "size": "800 г",
       "price": 450,
-      "invoice": "Пельмени «Мираторг»",
-      "photo": ""
+      "invoice": "Пельмени «Мираторг»"
     },
     {
       "id": "dumpling4",
@@ -3094,8 +2791,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пельмени «Останкино» традиционные",
       "size": "900 г",
       "price": 300,
-      "invoice": "Пельмени «Останкино»",
-      "photo": ""
+      "invoice": "Пельмени «Останкино»"
     },
     {
       "id": "dumpling5",
@@ -3104,8 +2800,7 @@ window.KORZINKA_CATALOG = {
       "name": "Пельмени «Стародворье» с говядиной и свининой",
       "size": "700 г",
       "price": 350,
-      "invoice": "Пельмени «Стародворье»",
-      "photo": ""
+      "invoice": "Пельмени «Стародворье»"
     },
     {
       "id": "cutlet1",
@@ -3114,8 +2809,7 @@ window.KORZINKA_CATALOG = {
       "name": "Котлеты куриные",
       "size": "450 г",
       "price": 220,
-      "invoice": "Котлеты куриные, 450 г",
-      "photo": ""
+      "invoice": "Котлеты куриные, 450 г"
     },
     {
       "id": "cutlet2",
@@ -3124,8 +2818,7 @@ window.KORZINKA_CATALOG = {
       "name": "Котлеты свино-говяжьи домашние",
       "size": "400 г",
       "price": 280,
-      "invoice": "Котлеты домашние, 400 г",
-      "photo": ""
+      "invoice": "Котлеты домашние, 400 г"
     },
     {
       "id": "cutlet3",
@@ -3134,8 +2827,7 @@ window.KORZINKA_CATALOG = {
       "name": "Котлеты из индейки",
       "size": "400 г",
       "price": 300,
-      "invoice": "Котлеты из индейки, 400 г",
-      "photo": ""
+      "invoice": "Котлеты из индейки, 400 г"
     },
     {
       "id": "cutlet4",
@@ -3144,8 +2836,7 @@ window.KORZINKA_CATALOG = {
       "name": "Котлеты по-киевски",
       "size": "460 г",
       "price": 350,
-      "invoice": "Котлеты по-киевски, 460 г",
-      "photo": ""
+      "invoice": "Котлеты по-киевски, 460 г"
     },
     {
       "id": "cutlet5",
@@ -3154,8 +2845,7 @@ window.KORZINKA_CATALOG = {
       "name": "Котлеты говяжьи",
       "size": "400 г",
       "price": 330,
-      "invoice": "Котлеты говяжьи, 400 г",
-      "photo": ""
+      "invoice": "Котлеты говяжьи, 400 г"
     },
     {
       "id": "pancake1",
@@ -3164,8 +2854,7 @@ window.KORZINKA_CATALOG = {
       "name": "Блинчики «С пылу с жару» с мясом",
       "size": "360 г",
       "price": 220,
-      "invoice": "Блинчики с мясом, 360 г",
-      "photo": ""
+      "invoice": "Блинчики с мясом, 360 г"
     },
     {
       "id": "pancake2",
@@ -3174,8 +2863,7 @@ window.KORZINKA_CATALOG = {
       "name": "Блинчики «С пылу с жару» с творогом",
       "size": "360 г",
       "price": 200,
-      "invoice": "Блинчики с творогом, 360 г",
-      "photo": ""
+      "invoice": "Блинчики с творогом, 360 г"
     },
     {
       "id": "pancake3",
@@ -3184,8 +2872,7 @@ window.KORZINKA_CATALOG = {
       "name": "Блинчики «Морозко» с ветчиной и сыром",
       "size": "420 г",
       "price": 250,
-      "invoice": "Блинчики с ветчиной и сыром",
-      "photo": ""
+      "invoice": "Блинчики с ветчиной и сыром"
     },
     {
       "id": "pancake4",
@@ -3194,8 +2881,7 @@ window.KORZINKA_CATALOG = {
       "name": "Блинчики с вишней",
       "size": "350 г",
       "price": 220,
-      "invoice": "Блинчики с вишней, 350 г",
-      "photo": ""
+      "invoice": "Блинчики с вишней, 350 г"
     },
     {
       "id": "pancake5",
@@ -3204,8 +2890,7 @@ window.KORZINKA_CATALOG = {
       "name": "Блинчики без начинки",
       "size": "350 г",
       "price": 150,
-      "invoice": "Блинчики без начинки, 350 г",
-      "photo": ""
+      "invoice": "Блинчики без начинки, 350 г"
     },
     {
       "id": "chips1",
@@ -3214,8 +2899,7 @@ window.KORZINKA_CATALOG = {
       "name": "Чипсы Lay’s со сметаной и зеленью",
       "size": "140 г",
       "price": 180,
-      "invoice": "Чипсы Lay’s сметана и зелень",
-      "photo": ""
+      "invoice": "Чипсы Lay’s сметана и зелень"
     },
     {
       "id": "chips2",
@@ -3224,8 +2908,7 @@ window.KORZINKA_CATALOG = {
       "name": "Чипсы Lay’s с крабом",
       "size": "140 г",
       "price": 180,
-      "invoice": "Чипсы Lay’s с крабом",
-      "photo": ""
+      "invoice": "Чипсы Lay’s с крабом"
     },
     {
       "id": "chips3",
@@ -3234,8 +2917,7 @@ window.KORZINKA_CATALOG = {
       "name": "Чипсы «Русская картошка» с сыром",
       "size": "130 г",
       "price": 120,
-      "invoice": "Чипсы «Русская картошка»",
-      "photo": ""
+      "invoice": "Чипсы «Русская картошка»"
     },
     {
       "id": "chips4",
@@ -3244,8 +2926,7 @@ window.KORZINKA_CATALOG = {
       "name": "Чипсы «Московский картофель» со сметаной и луком",
       "size": "130 г",
       "price": 130,
-      "invoice": "Чипсы «Московский картофель»",
-      "photo": ""
+      "invoice": "Чипсы «Московский картофель»"
     },
     {
       "id": "chips5",
@@ -3254,8 +2935,7 @@ window.KORZINKA_CATALOG = {
       "name": "Чипсы Pringles Original",
       "size": "165 г",
       "price": 350,
-      "invoice": "Чипсы Pringles Original",
-      "photo": ""
+      "invoice": "Чипсы Pringles Original"
     },
     {
       "id": "crouton1",
@@ -3264,8 +2944,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сухарики «Хрусteam» багет с сыром",
       "size": "60 г",
       "price": 65,
-      "invoice": "Сухарики «Хрусteam» сыр",
-      "photo": ""
+      "invoice": "Сухарики «Хрусteam» сыр"
     },
     {
       "id": "crouton2",
@@ -3274,8 +2953,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сухарики «Кириешки» с беконом",
       "size": "40 г",
       "price": 35,
-      "invoice": "Сухарики «Кириешки» бекон",
-      "photo": ""
+      "invoice": "Сухарики «Кириешки» бекон"
     },
     {
       "id": "crouton3",
@@ -3284,8 +2962,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сухарики «3 корочки» с холодцом и хреном",
       "size": "40 г",
       "price": 35,
-      "invoice": "Сухарики «3 корочки»",
-      "photo": ""
+      "invoice": "Сухарики «3 корочки»"
     },
     {
       "id": "crouton4",
@@ -3294,8 +2971,7 @@ window.KORZINKA_CATALOG = {
       "name": "Гренки «Фишка» чесночные",
       "size": "120 г",
       "price": 90,
-      "invoice": "Гренки «Фишка» чесночные",
-      "photo": ""
+      "invoice": "Гренки «Фишка» чесночные"
     },
     {
       "id": "crouton5",
@@ -3304,8 +2980,7 @@ window.KORZINKA_CATALOG = {
       "name": "Сухарики «Хрусteam» со сметаной",
       "size": "60 г",
       "price": 60,
-      "invoice": "Сухарики «Хрусteam» сметана",
-      "photo": ""
+      "invoice": "Сухарики «Хрусteam» сметана"
     },
     {
       "id": "nuts1",
@@ -3314,8 +2989,7 @@ window.KORZINKA_CATALOG = {
       "name": "Арахис жареный солёный",
       "size": "150 г",
       "price": 90,
-      "invoice": "Арахис жареный солёный",
-      "photo": ""
+      "invoice": "Арахис жареный солёный"
     },
     {
       "id": "nuts2",
@@ -3324,8 +2998,7 @@ window.KORZINKA_CATALOG = {
       "name": "Миндаль жареный",
       "size": "100 г",
       "price": 200,
-      "invoice": "Миндаль жареный, 100 г",
-      "photo": ""
+      "invoice": "Миндаль жареный, 100 г"
     },
     {
       "id": "nuts3",
@@ -3334,8 +3007,7 @@ window.KORZINKA_CATALOG = {
       "name": "Кешью жареный",
       "size": "100 г",
       "price": 220,
-      "invoice": "Кешью жареный, 100 г",
-      "photo": ""
+      "invoice": "Кешью жареный, 100 г"
     },
     {
       "id": "nuts4",
@@ -3344,8 +3016,7 @@ window.KORZINKA_CATALOG = {
       "name": "Фисташки жареные солёные",
       "size": "100 г",
       "price": 240,
-      "invoice": "Фисташки солёные, 100 г",
-      "photo": ""
+      "invoice": "Фисташки солёные, 100 г"
     },
     {
       "id": "nuts5",
@@ -3354,8 +3025,7 @@ window.KORZINKA_CATALOG = {
       "name": "Грецкий орех очищенный",
       "size": "100 г",
       "price": 170,
-      "invoice": "Грецкий орех, 100 г",
-      "photo": ""
+      "invoice": "Грецкий орех, 100 г"
     },
     {
       "id": "bar1",
@@ -3364,8 +3034,7 @@ window.KORZINKA_CATALOG = {
       "name": "Батончик Snickers",
       "size": "50 г",
       "price": 65,
-      "invoice": "Батончик Snickers",
-      "photo": ""
+      "invoice": "Батончик Snickers"
     },
     {
       "id": "bar2",
@@ -3374,8 +3043,7 @@ window.KORZINKA_CATALOG = {
       "name": "Батончик Mars",
       "size": "50 г",
       "price": 65,
-      "invoice": "Батончик Mars",
-      "photo": ""
+      "invoice": "Батончик Mars"
     },
     {
       "id": "bar3",
@@ -3384,8 +3052,7 @@ window.KORZINKA_CATALOG = {
       "name": "Батончик Bounty",
       "size": "55 г",
       "price": 70,
-      "invoice": "Батончик Bounty",
-      "photo": ""
+      "invoice": "Батончик Bounty"
     },
     {
       "id": "bar4",
@@ -3394,8 +3061,7 @@ window.KORZINKA_CATALOG = {
       "name": "Батончик Twix",
       "size": "55 г",
       "price": 70,
-      "invoice": "Батончик Twix",
-      "photo": ""
+      "invoice": "Батончик Twix"
     },
     {
       "id": "bar5",
@@ -3404,8 +3070,7 @@ window.KORZINKA_CATALOG = {
       "name": "Батончик «Бабаевский» с помадно-сливочной начинкой",
       "size": "50 г",
       "price": 65,
-      "invoice": "Батончик «Бабаевский»",
-      "photo": ""
+      "invoice": "Батончик «Бабаевский»"
     },
     {
       "id": "soap1",
@@ -3414,8 +3079,7 @@ window.KORZINKA_CATALOG = {
       "name": "Мыло «Дуру» 1+1+1 крем",
       "size": "80 г",
       "price": 55,
-      "invoice": "Мыло «Дуру» крем",
-      "photo": ""
+      "invoice": "Мыло «Дуру» крем"
     },
     {
       "id": "soap2",
@@ -3424,8 +3088,7 @@ window.KORZINKA_CATALOG = {
       "name": "Мыло «Палмолив» с оливой",
       "size": "90 г",
       "price": 80,
-      "invoice": "Мыло «Палмолив» с оливой",
-      "photo": ""
+      "invoice": "Мыло «Палмолив» с оливой"
     },
     {
       "id": "soap3",
@@ -3434,8 +3097,7 @@ window.KORZINKA_CATALOG = {
       "name": "Мыло «Невская косметика» детское",
       "size": "90 г",
       "price": 50,
-      "invoice": "Мыло «Невская косметика»",
-      "photo": ""
+      "invoice": "Мыло «Невская косметика»"
     },
     {
       "id": "soap4",
@@ -3444,8 +3106,7 @@ window.KORZINKA_CATALOG = {
       "name": "Мыло «Дав» крем-мыло",
       "size": "90 г",
       "price": 130,
-      "invoice": "Крем-мыло «Дав»",
-      "photo": ""
+      "invoice": "Крем-мыло «Дав»"
     },
     {
       "id": "soap5",
@@ -3454,8 +3115,7 @@ window.KORZINKA_CATALOG = {
       "name": "Мыло жидкое «Бархатные ручки»",
       "size": "240 мл",
       "price": 170,
-      "invoice": "Мыло «Бархатные ручки»",
-      "photo": ""
+      "invoice": "Мыло «Бархатные ручки»"
     },
     {
       "id": "clean1",
@@ -3464,8 +3124,7 @@ window.KORZINKA_CATALOG = {
       "name": "Средство для мытья посуды Fairy «Лимон»",
       "size": "450 мл",
       "price": 180,
-      "invoice": "Средство Fairy «Лимон»",
-      "photo": ""
+      "invoice": "Средство Fairy «Лимон»"
     },
     {
       "id": "clean2",
@@ -3474,8 +3133,7 @@ window.KORZINKA_CATALOG = {
       "name": "Средство для мытья посуды AOS",
       "size": "450 мл",
       "price": 150,
-      "invoice": "Средство для посуды AOS",
-      "photo": ""
+      "invoice": "Средство для посуды AOS"
     },
     {
       "id": "clean3",
@@ -3484,8 +3142,7 @@ window.KORZINKA_CATALOG = {
       "name": "Средство для мытья посуды «Сорти»",
       "size": "450 мл",
       "price": 100,
-      "invoice": "Средство «Сорти»",
-      "photo": ""
+      "invoice": "Средство «Сорти»"
     },
     {
       "id": "clean4",
@@ -3494,8 +3151,7 @@ window.KORZINKA_CATALOG = {
       "name": "Средство для мытья полов Mr. Proper",
       "size": "1 л",
       "price": 260,
-      "invoice": "Средство Mr. Proper, 1 л",
-      "photo": ""
+      "invoice": "Средство Mr. Proper, 1 л"
     },
     {
       "id": "clean5",
@@ -3504,8 +3160,7 @@ window.KORZINKA_CATALOG = {
       "name": "Средство для мытья стёкол Clin",
       "size": "500 мл",
       "price": 250,
-      "invoice": "Средство для стёкол Clin",
-      "photo": ""
+      "invoice": "Средство для стёкол Clin"
     },
     {
       "id": "paste1",
@@ -3514,8 +3169,7 @@ window.KORZINKA_CATALOG = {
       "name": "Зубная паста Colgate «Тройное действие»",
       "size": "100 мл",
       "price": 150,
-      "invoice": "Зубная паста Colgate",
-      "photo": ""
+      "invoice": "Зубная паста Colgate"
     },
     {
       "id": "paste2",
@@ -3524,8 +3178,7 @@ window.KORZINKA_CATALOG = {
       "name": "Зубная паста «Лесной бальзам» с корой дуба",
       "size": "75 мл",
       "price": 130,
-      "invoice": "Паста «Лесной бальзам»",
-      "photo": ""
+      "invoice": "Паста «Лесной бальзам»"
     },
     {
       "id": "paste3",
@@ -3534,8 +3187,7 @@ window.KORZINKA_CATALOG = {
       "name": "Зубная паста Splat Professional «Биокальций»",
       "size": "100 мл",
       "price": 250,
-      "invoice": "Паста Splat «Биокальций»",
-      "photo": ""
+      "invoice": "Паста Splat «Биокальций»"
     },
     {
       "id": "paste4",
@@ -3544,8 +3196,7 @@ window.KORZINKA_CATALOG = {
       "name": "Зубная паста R.O.C.S. «Активный кальций»",
       "size": "94 г",
       "price": 400,
-      "invoice": "Паста R.O.C.S.",
-      "photo": ""
+      "invoice": "Паста R.O.C.S."
     },
     {
       "id": "paste5",
@@ -3554,8 +3205,7 @@ window.KORZINKA_CATALOG = {
       "name": "Зубная паста Sensodyne «Комплексная защита»",
       "size": "75 мл",
       "price": 350,
-      "invoice": "Паста Sensodyne",
-      "photo": ""
+      "invoice": "Паста Sensodyne"
     },
     {
       "id": "shampoo1",
@@ -3564,8 +3214,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шампунь «Чистая линия» с крапивой",
       "size": "400 мл",
       "price": 220,
-      "invoice": "Шампунь «Чистая линия»",
-      "photo": ""
+      "invoice": "Шампунь «Чистая линия»"
     },
     {
       "id": "shampoo2",
@@ -3574,8 +3223,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шампунь «Шаума» 7 трав",
       "size": "380 мл",
       "price": 250,
-      "invoice": "Шампунь «Шаума» 7 трав",
-      "photo": ""
+      "invoice": "Шампунь «Шаума» 7 трав"
     },
     {
       "id": "shampoo3",
@@ -3584,8 +3232,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шампунь Head & Shoulders «Основной уход»",
       "size": "400 мл",
       "price": 500,
-      "invoice": "Шампунь Head & Shoulders",
-      "photo": ""
+      "invoice": "Шампунь Head & Shoulders"
     },
     {
       "id": "shampoo4",
@@ -3594,8 +3241,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шампунь Pantene «Интенсивное восстановление»",
       "size": "400 мл",
       "price": 450,
-      "invoice": "Шампунь Pantene",
-      "photo": ""
+      "invoice": "Шампунь Pantene"
     },
     {
       "id": "shampoo5",
@@ -3604,8 +3250,7 @@ window.KORZINKA_CATALOG = {
       "name": "Шампунь «Невская косметика» дегтярный",
       "size": "250 мл",
       "price": 180,
-      "invoice": "Шампунь дегтярный",
-      "photo": ""
+      "invoice": "Шампунь дегтярный"
     },
     {
       "id": "gel1",
@@ -3614,8 +3259,7 @@ window.KORZINKA_CATALOG = {
       "name": "Гель для душа «Палмолив» с оливой",
       "size": "250 мл",
       "price": 220,
-      "invoice": "Гель «Палмолив» с оливой",
-      "photo": ""
+      "invoice": "Гель «Палмолив» с оливой"
     },
     {
       "id": "gel2",
@@ -3624,8 +3268,7 @@ window.KORZINKA_CATALOG = {
       "name": "Гель для душа «Нивея» «Крем и абрикос»",
       "size": "250 мл",
       "price": 270,
-      "invoice": "Гель «Нивея»",
-      "photo": ""
+      "invoice": "Гель «Нивея»"
     },
     {
       "id": "gel3",
@@ -3634,8 +3277,7 @@ window.KORZINKA_CATALOG = {
       "name": "Гель для душа «Чистая линия» с клубникой",
       "size": "250 мл",
       "price": 170,
-      "invoice": "Гель «Чистая линия»",
-      "photo": ""
+      "invoice": "Гель «Чистая линия»"
     },
     {
       "id": "gel4",
@@ -3644,8 +3286,7 @@ window.KORZINKA_CATALOG = {
       "name": "Гель для душа «Фа» «Райское наслаждение»",
       "size": "250 мл",
       "price": 220,
-      "invoice": "Гель «Фа»",
-      "photo": ""
+      "invoice": "Гель «Фа»"
     },
     {
       "id": "gel5",
@@ -3654,8 +3295,7 @@ window.KORZINKA_CATALOG = {
       "name": "Гель для душа «Ле Петит Марселье» «Белый персик и нектарин»",
       "size": "250 мл",
       "price": 280,
-      "invoice": "Гель «Ле Петит Марселье»",
-      "photo": ""
+      "invoice": "Гель «Ле Петит Марселье»"
     }
   ],
   "rates": [
@@ -3670,14 +3310,14 @@ window.KORZINKA_CATALOG = {
       "price": 30
     }
   ],
-  "shelf": [
-    "tomatoes",
-    "milk",
-    "bread",
-    "apples",
-    "carrots",
-    "bananas",
-    "strawberries",
-    "yogurt"
+  "featured": [
+    "veg5",
+    "milk1",
+    "bread5",
+    "fresh_fish1",
+    "fruit1",
+    "juice1",
+    "meat1",
+    "veg2"
   ]
 };

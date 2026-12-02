@@ -10,9 +10,9 @@
   <meta name="page-kind" content="place">
   <title>Корзинка — магазин продуктов</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="catalog.js"></script>
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script defer src="catalog.js?v=2"></script>
+  <script defer src="app.js?v=2"></script>
 </head>
 <body>
   <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -29,15 +29,17 @@
     <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
     <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 11v5m0-8h.01"/></symbol>
-    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M19.4 4.5c.3 7.6-2.5 13-7.9 13-2.5 0-4-1.6-4-4.1 0-5.3 5.4-8.3 11.9-8.9ZM5 20l8.4-8.4"/></symbol>
   </svg>
 
-  <header class="topbar">
-    <div class="shell topbar-inner">
-      <button class="brand" type="button" data-view="shop" aria-label="Корзинка, каталог">
-        <span class="brand-mark"><svg class="icon"><use href="#i-basket"></use></svg></span>
-        <span>Корзинка</span>
-      </button>
+  <header class="topbar shell" data-enter>
+    <div class="brand-panel">
+      <h1>Корзинка</h1>
+      <p>Продукты на каждый день</p>
+      <div class="brand-art" aria-hidden="true">
+        <span class="art-orbit"></span>
+        <span class="art-leaf"></span>
+        <span class="art-basket"><svg class="icon"><use href="#i-basket"></use></svg></span>
+      </div>
       <button id="about-button" class="icon-button" type="button" aria-label="О магазине">
         <svg class="icon"><use href="#i-info"></use></svg>
       </button>
@@ -46,13 +48,6 @@
 
   <main class="shell main">
     <section id="shop-view" aria-label="Магазин">
-      <div class="hero" data-enter>
-        <img class="hero-image" src="assets/grocery-basket.webp" width="1440" height="960" alt="" fetchpriority="high">
-        <div class="hero-copy">
-          <h1>Продукты<br>на каждый день</h1>
-          <p>С доставкой или самовывозом</p>
-        </div>
-      </div>
       <div class="shop-controls">
         <div class="segmented" id="fulfillment" role="group" aria-label="Способ получения" data-mode="delivery">
           <span class="segment-slide" aria-hidden="true"></span>
@@ -66,22 +61,22 @@
       </div>
       <div class="categories" id="categories" role="group" aria-label="Категории товаров"></div>
       <div class="section-head">
-        <h2 id="catalog-title">На каждый день</h2>
+        <h2 id="catalog-title">Каталог</h2>
         <label id="subcategory-control" class="subcategory" hidden>
           <span class="sr-only">Подкатегория</span><select id="subcategory"></select>
         </label>
-        <span id="result-count" class="result-count" aria-live="polite"></span>
+        <span id="result-count" class="sr-only" aria-live="polite"></span>
       </div>
-      <div id="catalog" class="catalog"></div>
+      <div id="catalog" class="catalog" aria-labelledby="catalog-title"></div>
       <button id="load-more" class="button secondary more" type="button" hidden>Показать ещё <svg class="icon"><use href="#i-arrow"></use></svg></button>
     </section>
 
     <section id="orders-view" class="inner-view" hidden>
-      <h1>Заказы</h1>
+      <h2>Заказы</h2>
       <div id="orders"></div>
     </section>
     <section id="reviews-view" class="inner-view" hidden>
-      <h1>Отзывы</h1>
+      <h2>Отзывы</h2>
       <form id="review-form" class="panel review-form">
         <fieldset>
           <legend>Как вам «Корзинка»?</legend>
@@ -95,19 +90,16 @@
     </section>
   </main>
 
-  <footer class="dock" aria-label="Навигация магазина">
-    <div class="shell dock-inner">
-      <button id="open-cart" class="button primary cart-button" type="button">
-        <svg class="icon"><use href="#i-basket"></use></svg>
-        <span>Корзина</span><span id="cart-count" class="cart-count" hidden></span><strong id="cart-total">0 ₽</strong>
-        <svg class="icon cart-arrow"><use href="#i-arrow"></use></svg>
+  <footer class="dock">
+    <nav class="tabs shell" aria-label="Разделы">
+      <button data-view="shop" type="button" aria-current="page"><span class="tab-icon"><svg class="icon"><use href="#i-grid"></use></svg></span>Каталог</button>
+      <button id="open-cart" type="button" aria-haspopup="dialog">
+        <span class="tab-icon"><svg class="icon"><use href="#i-basket"></use></svg><span id="cart-count" class="cart-count" hidden></span></span>
+        <span id="cart-label">Корзина</span><strong id="cart-total" hidden></strong>
       </button>
-      <nav class="tabs" aria-label="Разделы">
-        <button data-view="shop" type="button" aria-current="page"><svg class="icon"><use href="#i-grid"></use></svg>Каталог</button>
-        <button data-view="orders" type="button"><svg class="icon"><use href="#i-receipt"></use></svg>Заказы</button>
-        <button data-view="reviews" type="button"><svg class="icon"><use href="#i-star"></use></svg>Отзывы</button>
-      </nav>
-    </div>
+      <button data-view="orders" type="button"><span class="tab-icon"><svg class="icon"><use href="#i-receipt"></use></svg></span>Заказы</button>
+      <button data-view="reviews" type="button"><span class="tab-icon"><svg class="icon"><use href="#i-star"></use></svg></span>Отзывы</button>
+    </nav>
   </footer>
 
   <dialog id="cart-dialog" class="sheet" closedby="any" aria-labelledby="sheet-title">
