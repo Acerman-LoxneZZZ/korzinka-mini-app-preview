@@ -121,6 +121,8 @@ function renderCatalog() {
 
 function setCategory(id) {
   category = id;
+  document.documentElement.dataset.categoryTone = category;
+  syncTelegramColors();
   group = "";
   limit = null;
   document.querySelectorAll(".category").forEach(button => {
@@ -384,6 +386,8 @@ function setView(next) {
   if (cartDialog.open) cartDialog.close();
   if (view === next) return;
   view = next;
+  document.documentElement.dataset.view = view;
+  syncTelegramColors();
   for (const name of ["shop", "orders", "reviews"]) {
     const section = $("#" + name + "-view");
     section.hidden = name !== view;
@@ -440,6 +444,13 @@ $("#about-button").addEventListener("click", () => {
   syncBack();
 });
 
+function syncTelegramColors() {
+  if (!telegram?.isVersionAtLeast("6.1")) return;
+  const color = getComputedStyle(document.documentElement).getPropertyValue("--page-bg").trim();
+  telegram.setBackgroundColor(color);
+  if (telegram.isVersionAtLeast("6.9")) telegram.setHeaderColor(color);
+}
+
 function syncBack() {
   const back = telegram?.BackButton;
   if (!back) return;
@@ -470,11 +481,10 @@ if (/tgWebApp/.test(location.hash + location.search)) {
   script.onload = () => {
     telegram = window.Telegram?.WebApp;
     if (!telegram) return;
+    syncTelegramColors();
     telegram.ready();
     telegram.expand();
     if (telegram.isVersionAtLeast("6.1")) {
-      telegram.setHeaderColor("#f8f6ef");
-      telegram.setBackgroundColor("#f8f6ef");
       telegram.BackButton.onClick(() => {
         const dialog = document.querySelector("dialog[open]");
         if (dialog) dialog.close();
