@@ -3,11 +3,8 @@
 const {categories, products, rates, featured} = window.KORZINKA_CATALOG;
 const byId = new Map(products.map(product => [product.id, product]));
 const byCategory = new Map(categories.map(item => [item.id, item]));
-const categoryIcons = ["🥛", "🥩", "🐟", "🥖", "🌿", "🌾", "🍫", "🧃", "🍲", "🍿", "🧼"];
-const produceIcons = [
-  ["томат", "🍅"], ["яблок", "🍏"], ["морков", "🥕"], ["банан", "🍌"],
-  ["клубник", "🍓"], ["огур", "🥒"], ["картофел", "🥔"], ["лимон", "🍋"],
-];
+const categoryIcons = ["milk", "beef", "fish", "croissant", "apple", "wheat", "candy",
+  "cup-soda", "cooking-pot", "popcorn", "spray-can"];
 const featuredIds = new Set(featured);
 const defaultProducts = [...featured.map(id => byId.get(id)).filter(Boolean),
   ...products.filter(product => !featuredIds.has(product.id))];
@@ -83,9 +80,8 @@ function stepper(product, motion = "") {
 }
 
 function productRow(product) {
-  const produceMarker = product.category === "c4" &&
-    produceIcons.find(([prefix]) => normalize(product.name).startsWith(prefix));
-  const marker = produceMarker?.[1] || categoryIcons[Number(product.category.slice(1))] || "🛒";
+  const symbol = categoryIcons[Number(product.category.slice(1))];
+  const marker = icon(symbol ? "category-" + symbol : "basket");
   const meta = product.size || product.group;
   return '<article class="product" data-category-tone="' + escape(product.category) +
     '"><span class="product-marker" aria-hidden="true">' + marker + '</span>' +
